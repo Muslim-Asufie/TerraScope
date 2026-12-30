@@ -1,0 +1,9 @@
+label,Training,Validation,Testing,Total
+Alluvial soil,403,101,287,791
+Black,230,57,182,469
+Chalky,287,72,161,520
+Clay soil,189,47,142,378
+Mary,309,78,170,557
+Red soil,262,66,196,524
+Sand,296,74,168,538
+Silt,293,73,156,522
