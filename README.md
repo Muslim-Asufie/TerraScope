@@ -1,6 +1,7 @@
 # TerraScope
 ### Deep Learning-Based Soil Type Classification with Grad-CAM Explainability
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://terrascope-ml.streamlit.app/)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-1B3B2B?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
@@ -56,10 +57,10 @@ The application ships as a standalone six-page **Streamlit** web interface ready
 
 ### Academic Context
 
-- **Developer:** `[Nama Lengkap]`
-- **Student ID (NIM):** `[NIM]`
+- **Developer:** Muslim Asufie
+- **Student ID (NIM):** `202510370110124`
 - **Course:** Machine Learning (Pembelajaran Mesin)
-- **Institution:** `[Nama Institusi / Universitas]`
+- **Institution:** Universitas Muhammadiyah Malang
 - **Project Type:** Final Practical Examination (UAP)
 - **Theme:** Agriculture / Soil Analysis
 - **Data Type:** Image
@@ -476,7 +477,7 @@ else:
 
 ### Deploy to Streamlit Community Cloud
 
-- **Public Demo:** `[URL Streamlit Community Cloud]`
+- **Public Demo:** [TerraScope | Atlas Identifikasi Tanah · Streamlit](https://terrascope-ml.streamlit.app/)
 
 To deploy your own instance:
 1. Push this repository to GitHub (keep `models/`, `results/`, `static/images/`, `data/`, `src/`, and `dashboard/`; `dataset/` and `.venv/` are ignored via `.gitignore`).
@@ -581,12 +582,12 @@ TerraScope/
 
 ### Project Developer
 
-**`[Nama Lengkap]`** (Template identitas)
+**Muslim Asufie**
 
 - **NIM:** `202510370110124`
-- **Institution:** `Universitas Muhammdiyah Malang`
+- **Institution:** Universitas Muhammadiyah Malang
 - **Course:** Machine Learning (UAP)
-- **GitHub:** `https://github.com/Muslim-Asufie`
+- **GitHub:** [Muslim-Asufie](https://github.com/Muslim-Asufie)
 
 ---
 
@@ -600,7 +601,7 @@ The source code of TerraScope is released under the MIT License (see `pyproject.
 
 - The Soil Data V3 dataset publisher and Kaggle community.
 - PyTorch, Torchvision, Streamlit, Flask, and Plotly open-source maintainers.
-- The Machine Learning course and teaching assistants at `[Nama Institusi / Universitas]`.
+- The Machine Learning course and teaching assistants at Universitas Muhammadiyah Malang.
 
 ---
 
@@ -608,8 +609,8 @@ The source code of TerraScope is released under the MIT License (see `pyproject.
 
 - **Repository:** [TerraScope on GitHub](https://github.com/Muslim-Asufie/TerraScope)
 - **Dataset:** [Soil Data V3 on Kaggle](https://www.kaggle.com/datasets/gosegomenwe/soil-data-v3)
-- **Live Demo:** `[URL Streamlit Community Cloud]`
-- **Email:** `[email@example.com]`
+- **Live Demo:** [TerraScope | Atlas Identifikasi Tanah · Streamlit](https://terrascope-ml.streamlit.app/)
+- **Email:** [mmnaasufie@gmail.com](mailto:mmnaasufie@gmail.com)
 
 ---
 
