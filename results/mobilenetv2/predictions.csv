@@ -1,0 +1,1463 @@
+actual,predicted,confidence,actual_label,predicted_label,correct
+0,0,0.95859385,Alluvial soil,Alluvial soil,True
+0,0,0.98440325,Alluvial soil,Alluvial soil,True
+0,0,0.9986285,Alluvial soil,Alluvial soil,True
+0,0,0.9393677,Alluvial soil,Alluvial soil,True
+0,0,0.9998012,Alluvial soil,Alluvial soil,True
+0,0,0.8192804,Alluvial soil,Alluvial soil,True
+0,0,0.99966943,Alluvial soil,Alluvial soil,True
+0,0,0.9355164,Alluvial soil,Alluvial soil,True
+0,0,0.97465307,Alluvial soil,Alluvial soil,True
+0,0,0.99528754,Alluvial soil,Alluvial soil,True
+0,0,0.99083626,Alluvial soil,Alluvial soil,True
+0,0,0.8423244,Alluvial soil,Alluvial soil,True
+0,0,0.84051114,Alluvial soil,Alluvial soil,True
+0,0,0.9876132,Alluvial soil,Alluvial soil,True
+0,0,0.996573,Alluvial soil,Alluvial soil,True
+0,0,0.97023916,Alluvial soil,Alluvial soil,True
+0,0,0.9789216,Alluvial soil,Alluvial soil,True
+0,0,0.488731,Alluvial soil,Alluvial soil,True
+0,0,0.99992585,Alluvial soil,Alluvial soil,True
+0,1,0.53586483,Alluvial soil,Black,False
+0,0,0.68405986,Alluvial soil,Alluvial soil,True
+0,3,0.52344614,Alluvial soil,Clay soil,False
+0,0,0.9757858,Alluvial soil,Alluvial soil,True
+0,0,0.98514915,Alluvial soil,Alluvial soil,True
+0,0,0.9898263,Alluvial soil,Alluvial soil,True
+0,0,0.99675363,Alluvial soil,Alluvial soil,True
+0,0,0.9999571,Alluvial soil,Alluvial soil,True
+0,0,0.99983764,Alluvial soil,Alluvial soil,True
+0,0,0.9999912,Alluvial soil,Alluvial soil,True
+0,0,0.9999875,Alluvial soil,Alluvial soil,True
+0,0,0.9999976,Alluvial soil,Alluvial soil,True
+0,0,0.9997136,Alluvial soil,Alluvial soil,True
+0,0,0.99927825,Alluvial soil,Alluvial soil,True
+0,0,0.99823475,Alluvial soil,Alluvial soil,True
+0,0,0.98556757,Alluvial soil,Alluvial soil,True
+0,0,0.9880512,Alluvial soil,Alluvial soil,True
+0,0,0.997632,Alluvial soil,Alluvial soil,True
+0,0,0.9841436,Alluvial soil,Alluvial soil,True
+0,0,0.95939595,Alluvial soil,Alluvial soil,True
+0,0,0.9998623,Alluvial soil,Alluvial soil,True
+0,0,0.99976474,Alluvial soil,Alluvial soil,True
+0,0,0.9997973,Alluvial soil,Alluvial soil,True
+0,0,0.9979062,Alluvial soil,Alluvial soil,True
+0,0,0.999689,Alluvial soil,Alluvial soil,True
+0,0,0.99885213,Alluvial soil,Alluvial soil,True
+0,0,0.9967263,Alluvial soil,Alluvial soil,True
+0,0,0.99910754,Alluvial soil,Alluvial soil,True
+0,0,0.6774221,Alluvial soil,Alluvial soil,True
+0,0,0.999622,Alluvial soil,Alluvial soil,True
+0,0,0.9969131,Alluvial soil,Alluvial soil,True
+0,0,0.99995005,Alluvial soil,Alluvial soil,True
+0,0,0.9965675,Alluvial soil,Alluvial soil,True
+0,0,0.9998816,Alluvial soil,Alluvial soil,True
+0,0,0.9971283,Alluvial soil,Alluvial soil,True
+0,0,0.99700814,Alluvial soil,Alluvial soil,True
+0,0,0.96957344,Alluvial soil,Alluvial soil,True
+0,0,0.99033666,Alluvial soil,Alluvial soil,True
+0,0,0.9968014,Alluvial soil,Alluvial soil,True
+0,0,0.983613,Alluvial soil,Alluvial soil,True
+0,0,0.98499,Alluvial soil,Alluvial soil,True
+0,0,0.99698985,Alluvial soil,Alluvial soil,True
+0,0,0.999997,Alluvial soil,Alluvial soil,True
+0,0,0.9788831,Alluvial soil,Alluvial soil,True
+0,0,0.9999995,Alluvial soil,Alluvial soil,True
+0,0,0.9868253,Alluvial soil,Alluvial soil,True
+0,0,0.9404074,Alluvial soil,Alluvial soil,True
+0,0,0.9979171,Alluvial soil,Alluvial soil,True
+0,0,0.9990331,Alluvial soil,Alluvial soil,True
+0,0,0.9997874,Alluvial soil,Alluvial soil,True
+0,0,0.999915,Alluvial soil,Alluvial soil,True
+0,0,0.9999628,Alluvial soil,Alluvial soil,True
+0,0,0.99990845,Alluvial soil,Alluvial soil,True
+0,0,0.9998294,Alluvial soil,Alluvial soil,True
+0,0,0.9999949,Alluvial soil,Alluvial soil,True
+0,0,0.9378773,Alluvial soil,Alluvial soil,True
+0,0,0.79919744,Alluvial soil,Alluvial soil,True
+0,0,0.99683917,Alluvial soil,Alluvial soil,True
+0,0,0.99926394,Alluvial soil,Alluvial soil,True
+0,0,0.997936,Alluvial soil,Alluvial soil,True
+0,3,0.75027007,Alluvial soil,Clay soil,False
+0,0,0.99977094,Alluvial soil,Alluvial soil,True
+0,0,0.9999372,Alluvial soil,Alluvial soil,True
+0,0,0.99992096,Alluvial soil,Alluvial soil,True
+0,0,0.99997556,Alluvial soil,Alluvial soil,True
+0,0,0.99990594,Alluvial soil,Alluvial soil,True
+0,0,0.9998534,Alluvial soil,Alluvial soil,True
+0,0,0.9999988,Alluvial soil,Alluvial soil,True
+0,0,0.999977,Alluvial soil,Alluvial soil,True
+0,0,0.9999306,Alluvial soil,Alluvial soil,True
+0,0,0.99991405,Alluvial soil,Alluvial soil,True
+0,0,0.9999982,Alluvial soil,Alluvial soil,True
+0,0,0.9303719,Alluvial soil,Alluvial soil,True
+0,0,0.97756255,Alluvial soil,Alluvial soil,True
+0,0,0.9988657,Alluvial soil,Alluvial soil,True
+0,0,0.98932195,Alluvial soil,Alluvial soil,True
+0,0,0.95351607,Alluvial soil,Alluvial soil,True
+0,0,0.9917704,Alluvial soil,Alluvial soil,True
+0,0,0.99739516,Alluvial soil,Alluvial soil,True
+0,0,0.9999933,Alluvial soil,Alluvial soil,True
+0,0,0.99956304,Alluvial soil,Alluvial soil,True
+0,0,0.9998467,Alluvial soil,Alluvial soil,True
+0,0,0.99934727,Alluvial soil,Alluvial soil,True
+0,0,0.9956233,Alluvial soil,Alluvial soil,True
+0,0,0.9973291,Alluvial soil,Alluvial soil,True
+0,0,0.9612886,Alluvial soil,Alluvial soil,True
+0,0,0.95598483,Alluvial soil,Alluvial soil,True
+0,0,0.999998,Alluvial soil,Alluvial soil,True
+0,0,0.9999343,Alluvial soil,Alluvial soil,True
+0,0,0.99995947,Alluvial soil,Alluvial soil,True
+0,0,0.9999988,Alluvial soil,Alluvial soil,True
+0,0,0.98864615,Alluvial soil,Alluvial soil,True
+0,0,0.9972007,Alluvial soil,Alluvial soil,True
+0,0,0.9488401,Alluvial soil,Alluvial soil,True
+0,0,0.99874014,Alluvial soil,Alluvial soil,True
+0,0,0.99968684,Alluvial soil,Alluvial soil,True
+0,0,0.9976821,Alluvial soil,Alluvial soil,True
+0,0,0.99956304,Alluvial soil,Alluvial soil,True
+0,0,0.99210465,Alluvial soil,Alluvial soil,True
+0,0,0.9867002,Alluvial soil,Alluvial soil,True
+0,0,0.833722,Alluvial soil,Alluvial soil,True
+0,0,0.99336076,Alluvial soil,Alluvial soil,True
+0,0,0.9980326,Alluvial soil,Alluvial soil,True
+0,0,0.99994135,Alluvial soil,Alluvial soil,True
+0,0,0.9663048,Alluvial soil,Alluvial soil,True
+0,0,0.90949345,Alluvial soil,Alluvial soil,True
+0,0,0.9984378,Alluvial soil,Alluvial soil,True
+0,0,0.99559456,Alluvial soil,Alluvial soil,True
+0,0,0.98551476,Alluvial soil,Alluvial soil,True
+0,0,0.9968863,Alluvial soil,Alluvial soil,True
+0,0,0.9949869,Alluvial soil,Alluvial soil,True
+0,0,0.99261427,Alluvial soil,Alluvial soil,True
+0,0,0.99701643,Alluvial soil,Alluvial soil,True
+0,0,0.99945,Alluvial soil,Alluvial soil,True
+0,0,0.99947625,Alluvial soil,Alluvial soil,True
+0,0,0.99999607,Alluvial soil,Alluvial soil,True
+0,0,0.9920387,Alluvial soil,Alluvial soil,True
+0,0,0.98829544,Alluvial soil,Alluvial soil,True
+0,0,0.9977849,Alluvial soil,Alluvial soil,True
+0,0,0.5849632,Alluvial soil,Alluvial soil,True
+0,7,0.77396864,Alluvial soil,Silt,False
+0,0,0.96963644,Alluvial soil,Alluvial soil,True
+0,0,0.9999989,Alluvial soil,Alluvial soil,True
+0,0,0.9276116,Alluvial soil,Alluvial soil,True
+0,0,0.9999908,Alluvial soil,Alluvial soil,True
+0,0,0.8767255,Alluvial soil,Alluvial soil,True
+0,0,0.9901164,Alluvial soil,Alluvial soil,True
+0,0,0.97859883,Alluvial soil,Alluvial soil,True
+0,0,0.96835816,Alluvial soil,Alluvial soil,True
+0,0,0.9997955,Alluvial soil,Alluvial soil,True
+0,0,0.99988616,Alluvial soil,Alluvial soil,True
+0,0,0.9999771,Alluvial soil,Alluvial soil,True
+0,0,0.98666954,Alluvial soil,Alluvial soil,True
+0,0,0.9779774,Alluvial soil,Alluvial soil,True
+0,0,0.976222,Alluvial soil,Alluvial soil,True
+0,0,0.9990509,Alluvial soil,Alluvial soil,True
+0,3,0.66879106,Alluvial soil,Clay soil,False
+0,0,0.9933462,Alluvial soil,Alluvial soil,True
+0,0,0.99997854,Alluvial soil,Alluvial soil,True
+0,0,0.9999937,Alluvial soil,Alluvial soil,True
+0,0,0.99993026,Alluvial soil,Alluvial soil,True
+0,0,0.9998957,Alluvial soil,Alluvial soil,True
+0,0,0.97715783,Alluvial soil,Alluvial soil,True
+0,0,0.7983431,Alluvial soil,Alluvial soil,True
+0,0,0.9620842,Alluvial soil,Alluvial soil,True
+0,0,0.997142,Alluvial soil,Alluvial soil,True
+0,0,0.96049345,Alluvial soil,Alluvial soil,True
+0,0,0.9988281,Alluvial soil,Alluvial soil,True
+0,0,0.9998952,Alluvial soil,Alluvial soil,True
+0,0,0.9947338,Alluvial soil,Alluvial soil,True
+0,0,0.9806151,Alluvial soil,Alluvial soil,True
+0,0,0.9790221,Alluvial soil,Alluvial soil,True
+0,0,0.9998913,Alluvial soil,Alluvial soil,True
+0,0,0.9966698,Alluvial soil,Alluvial soil,True
+0,0,0.9996039,Alluvial soil,Alluvial soil,True
+0,0,0.98801535,Alluvial soil,Alluvial soil,True
+0,0,0.6925736,Alluvial soil,Alluvial soil,True
+0,0,0.94304883,Alluvial soil,Alluvial soil,True
+0,0,0.9865312,Alluvial soil,Alluvial soil,True
+0,0,0.99844366,Alluvial soil,Alluvial soil,True
+0,0,0.85657775,Alluvial soil,Alluvial soil,True
+0,0,0.7387102,Alluvial soil,Alluvial soil,True
+0,1,0.97248614,Alluvial soil,Black,False
+0,0,0.97891515,Alluvial soil,Alluvial soil,True
+0,0,0.990078,Alluvial soil,Alluvial soil,True
+0,0,0.99998677,Alluvial soil,Alluvial soil,True
+0,0,0.96914834,Alluvial soil,Alluvial soil,True
+0,0,0.9551808,Alluvial soil,Alluvial soil,True
+0,0,0.99799526,Alluvial soil,Alluvial soil,True
+0,0,0.39169547,Alluvial soil,Alluvial soil,True
+0,0,0.99987054,Alluvial soil,Alluvial soil,True
+0,0,0.99985886,Alluvial soil,Alluvial soil,True
+0,0,0.9411632,Alluvial soil,Alluvial soil,True
+0,0,0.9998079,Alluvial soil,Alluvial soil,True
+0,0,0.99671954,Alluvial soil,Alluvial soil,True
+0,0,0.9999224,Alluvial soil,Alluvial soil,True
+0,0,0.999848,Alluvial soil,Alluvial soil,True
+0,0,0.9648877,Alluvial soil,Alluvial soil,True
+0,0,0.97859484,Alluvial soil,Alluvial soil,True
+0,0,0.96634686,Alluvial soil,Alluvial soil,True
+0,0,0.99958354,Alluvial soil,Alluvial soil,True
+0,0,0.9999691,Alluvial soil,Alluvial soil,True
+0,0,0.99998367,Alluvial soil,Alluvial soil,True
+0,0,0.9974291,Alluvial soil,Alluvial soil,True
+0,0,0.99935406,Alluvial soil,Alluvial soil,True
+0,0,0.72107965,Alluvial soil,Alluvial soil,True
+0,0,0.99661165,Alluvial soil,Alluvial soil,True
+0,3,0.999706,Alluvial soil,Clay soil,False
+0,0,0.9934111,Alluvial soil,Alluvial soil,True
+0,0,0.99999297,Alluvial soil,Alluvial soil,True
+0,0,0.894581,Alluvial soil,Alluvial soil,True
+0,0,0.919204,Alluvial soil,Alluvial soil,True
+0,0,0.9965404,Alluvial soil,Alluvial soil,True
+0,0,0.9984566,Alluvial soil,Alluvial soil,True
+0,0,0.9996,Alluvial soil,Alluvial soil,True
+0,0,0.95078903,Alluvial soil,Alluvial soil,True
+0,0,0.9999467,Alluvial soil,Alluvial soil,True
+0,0,0.9818465,Alluvial soil,Alluvial soil,True
+0,0,0.99395764,Alluvial soil,Alluvial soil,True
+0,0,0.99999344,Alluvial soil,Alluvial soil,True
+0,0,0.9994049,Alluvial soil,Alluvial soil,True
+0,0,0.99995244,Alluvial soil,Alluvial soil,True
+0,0,0.99629825,Alluvial soil,Alluvial soil,True
+0,0,0.9448828,Alluvial soil,Alluvial soil,True
+0,0,0.9998037,Alluvial soil,Alluvial soil,True
+0,0,0.9994618,Alluvial soil,Alluvial soil,True
+0,0,0.9981629,Alluvial soil,Alluvial soil,True
+0,0,0.9985556,Alluvial soil,Alluvial soil,True
+0,0,0.9998673,Alluvial soil,Alluvial soil,True
+0,0,0.9999982,Alluvial soil,Alluvial soil,True
+0,0,0.99393165,Alluvial soil,Alluvial soil,True
+0,0,0.99999475,Alluvial soil,Alluvial soil,True
+0,0,0.9996166,Alluvial soil,Alluvial soil,True
+0,0,0.9998939,Alluvial soil,Alluvial soil,True
+0,0,0.99003965,Alluvial soil,Alluvial soil,True
+0,0,0.999925,Alluvial soil,Alluvial soil,True
+0,0,0.99639267,Alluvial soil,Alluvial soil,True
+0,0,0.9968827,Alluvial soil,Alluvial soil,True
+0,0,0.9969056,Alluvial soil,Alluvial soil,True
+0,0,0.9448618,Alluvial soil,Alluvial soil,True
+0,0,0.9962291,Alluvial soil,Alluvial soil,True
+0,0,0.9998983,Alluvial soil,Alluvial soil,True
+0,0,0.98002553,Alluvial soil,Alluvial soil,True
+0,0,0.99999595,Alluvial soil,Alluvial soil,True
+0,0,0.999977,Alluvial soil,Alluvial soil,True
+0,0,0.9373463,Alluvial soil,Alluvial soil,True
+0,3,0.86167467,Alluvial soil,Clay soil,False
+0,0,0.9999974,Alluvial soil,Alluvial soil,True
+0,0,0.99938667,Alluvial soil,Alluvial soil,True
+0,0,0.3659636,Alluvial soil,Alluvial soil,True
+0,0,0.9998832,Alluvial soil,Alluvial soil,True
+0,0,0.9901938,Alluvial soil,Alluvial soil,True
+0,0,0.98764044,Alluvial soil,Alluvial soil,True
+0,0,0.99598503,Alluvial soil,Alluvial soil,True
+0,0,0.7273619,Alluvial soil,Alluvial soil,True
+0,0,0.9939751,Alluvial soil,Alluvial soil,True
+0,0,0.9962203,Alluvial soil,Alluvial soil,True
+0,0,0.99199706,Alluvial soil,Alluvial soil,True
+0,0,0.9998915,Alluvial soil,Alluvial soil,True
+0,0,0.99666446,Alluvial soil,Alluvial soil,True
+0,0,0.9982886,Alluvial soil,Alluvial soil,True
+0,0,0.8940209,Alluvial soil,Alluvial soil,True
+0,0,0.9985468,Alluvial soil,Alluvial soil,True
+0,0,0.5497289,Alluvial soil,Alluvial soil,True
+0,0,0.9942514,Alluvial soil,Alluvial soil,True
+0,0,0.9829926,Alluvial soil,Alluvial soil,True
+0,0,0.9999193,Alluvial soil,Alluvial soil,True
+0,7,0.6479208,Alluvial soil,Silt,False
+0,0,0.7046234,Alluvial soil,Alluvial soil,True
+0,0,0.99999774,Alluvial soil,Alluvial soil,True
+0,0,0.78882855,Alluvial soil,Alluvial soil,True
+0,0,0.700452,Alluvial soil,Alluvial soil,True
+0,0,0.8684742,Alluvial soil,Alluvial soil,True
+0,0,0.99800915,Alluvial soil,Alluvial soil,True
+0,1,0.9359897,Alluvial soil,Black,False
+0,0,0.9994368,Alluvial soil,Alluvial soil,True
+0,0,0.98653686,Alluvial soil,Alluvial soil,True
+0,0,0.9807788,Alluvial soil,Alluvial soil,True
+0,0,0.9533028,Alluvial soil,Alluvial soil,True
+0,0,0.9988556,Alluvial soil,Alluvial soil,True
+0,0,0.9892056,Alluvial soil,Alluvial soil,True
+0,3,0.6788543,Alluvial soil,Clay soil,False
+0,3,0.99983835,Alluvial soil,Clay soil,False
+0,1,0.8589066,Alluvial soil,Black,False
+0,0,0.63331276,Alluvial soil,Alluvial soil,True
+0,0,0.9795812,Alluvial soil,Alluvial soil,True
+0,0,0.99981993,Alluvial soil,Alluvial soil,True
+0,0,0.93190336,Alluvial soil,Alluvial soil,True
+1,1,0.99954224,Black,Black,True
+1,1,0.9958121,Black,Black,True
+1,1,0.9999981,Black,Black,True
+1,1,0.9999615,Black,Black,True
+1,1,0.9996859,Black,Black,True
+1,1,0.9986689,Black,Black,True
+1,1,0.9999647,Black,Black,True
+1,1,0.94550025,Black,Black,True
+1,1,0.9998876,Black,Black,True
+1,1,0.9998765,Black,Black,True
+1,1,0.9999932,Black,Black,True
+1,1,0.9998573,Black,Black,True
+1,1,0.9999945,Black,Black,True
+1,1,0.9999993,Black,Black,True
+1,1,0.9999813,Black,Black,True
+1,1,0.9094356,Black,Black,True
+1,1,0.9990846,Black,Black,True
+1,1,1.0,Black,Black,True
+1,1,0.99408466,Black,Black,True
+1,1,0.9999976,Black,Black,True
+1,1,0.99917346,Black,Black,True
+1,1,0.999821,Black,Black,True
+1,1,0.97764504,Black,Black,True
+1,1,0.99998915,Black,Black,True
+1,1,0.99855894,Black,Black,True
+1,1,0.99289435,Black,Black,True
+1,1,0.99997175,Black,Black,True
+1,1,0.9905365,Black,Black,True
+1,1,0.9999621,Black,Black,True
+1,1,0.99946624,Black,Black,True
+1,1,0.9996518,Black,Black,True
+1,0,0.7893639,Black,Alluvial soil,False
+1,1,0.808211,Black,Black,True
+1,1,0.982143,Black,Black,True
+1,1,0.90226775,Black,Black,True
+1,1,0.9998884,Black,Black,True
+1,1,0.9999435,Black,Black,True
+1,1,0.99982387,Black,Black,True
+1,0,0.8212203,Black,Alluvial soil,False
+1,1,0.99332076,Black,Black,True
+1,1,0.99758244,Black,Black,True
+1,1,0.99973935,Black,Black,True
+1,1,0.999632,Black,Black,True
+1,1,0.9435219,Black,Black,True
+1,1,0.99999297,Black,Black,True
+1,1,0.9972579,Black,Black,True
+1,1,0.99978656,Black,Black,True
+1,1,0.99988675,Black,Black,True
+1,1,0.94206536,Black,Black,True
+1,1,0.9981171,Black,Black,True
+1,1,0.9984945,Black,Black,True
+1,1,0.97436166,Black,Black,True
+1,1,0.99999785,Black,Black,True
+1,1,0.9998977,Black,Black,True
+1,1,0.9997688,Black,Black,True
+1,1,0.9968027,Black,Black,True
+1,1,0.6033484,Black,Black,True
+1,1,0.9928631,Black,Black,True
+1,1,0.99997604,Black,Black,True
+1,1,0.945099,Black,Black,True
+1,1,0.8585411,Black,Black,True
+1,1,0.7690668,Black,Black,True
+1,1,0.99862945,Black,Black,True
+1,1,0.99990666,Black,Black,True
+1,1,0.9998915,Black,Black,True
+1,1,0.99997973,Black,Black,True
+1,1,0.9996382,Black,Black,True
+1,1,0.9962016,Black,Black,True
+1,1,0.99942684,Black,Black,True
+1,4,0.58205503,Black,Mary,False
+1,1,0.9996165,Black,Black,True
+1,1,0.99816495,Black,Black,True
+1,1,0.9993864,Black,Black,True
+1,1,0.9999832,Black,Black,True
+1,1,0.99999976,Black,Black,True
+1,1,0.9993813,Black,Black,True
+1,1,0.9999567,Black,Black,True
+1,1,0.99961203,Black,Black,True
+1,1,0.97381186,Black,Black,True
+1,1,0.9995778,Black,Black,True
+1,1,0.9940996,Black,Black,True
+1,1,0.8820285,Black,Black,True
+1,1,0.99988115,Black,Black,True
+1,1,0.9834825,Black,Black,True
+1,1,0.9911957,Black,Black,True
+1,1,0.9204539,Black,Black,True
+1,1,0.9931693,Black,Black,True
+1,0,0.48261514,Black,Alluvial soil,False
+1,1,0.99799675,Black,Black,True
+1,1,0.99988997,Black,Black,True
+1,1,0.99967384,Black,Black,True
+1,1,0.99999666,Black,Black,True
+1,1,0.9996275,Black,Black,True
+1,1,0.9788695,Black,Black,True
+1,1,0.9536661,Black,Black,True
+1,1,0.9999994,Black,Black,True
+1,1,0.99687153,Black,Black,True
+1,1,0.99857795,Black,Black,True
+1,1,0.9999027,Black,Black,True
+1,1,0.9995964,Black,Black,True
+1,1,0.9999441,Black,Black,True
+1,1,0.98369956,Black,Black,True
+1,1,0.9999993,Black,Black,True
+1,1,0.7263062,Black,Black,True
+1,1,0.987807,Black,Black,True
+1,1,0.97724086,Black,Black,True
+1,1,0.99974364,Black,Black,True
+1,1,0.99262977,Black,Black,True
+1,1,0.99992716,Black,Black,True
+1,1,0.9999939,Black,Black,True
+1,1,0.9992131,Black,Black,True
+1,1,0.999987,Black,Black,True
+1,1,0.9776143,Black,Black,True
+1,1,0.96549326,Black,Black,True
+1,1,0.9999659,Black,Black,True
+1,1,0.9996755,Black,Black,True
+1,1,0.9998173,Black,Black,True
+1,1,0.9942473,Black,Black,True
+1,1,0.99557567,Black,Black,True
+1,1,0.99996114,Black,Black,True
+1,1,0.9998586,Black,Black,True
+1,1,0.9998988,Black,Black,True
+1,1,0.997584,Black,Black,True
+1,1,0.99999535,Black,Black,True
+1,1,0.99998915,Black,Black,True
+1,6,0.848815,Black,Sand,False
+1,1,0.9998235,Black,Black,True
+1,1,0.99999475,Black,Black,True
+1,1,0.8481257,Black,Black,True
+1,1,0.966601,Black,Black,True
+1,1,0.9996196,Black,Black,True
+1,1,0.9999999,Black,Black,True
+1,1,0.9999447,Black,Black,True
+1,1,0.9948409,Black,Black,True
+1,1,0.999801,Black,Black,True
+1,1,0.8778179,Black,Black,True
+1,1,0.99714905,Black,Black,True
+1,0,0.8758597,Black,Alluvial soil,False
+1,1,0.9558186,Black,Black,True
+1,1,0.9956084,Black,Black,True
+1,1,0.9963295,Black,Black,True
+1,1,0.99993944,Black,Black,True
+1,0,0.62752664,Black,Alluvial soil,False
+1,1,0.9882527,Black,Black,True
+1,1,0.99692035,Black,Black,True
+1,1,0.99784267,Black,Black,True
+1,1,0.98606354,Black,Black,True
+1,1,0.9998913,Black,Black,True
+1,1,0.99989355,Black,Black,True
+1,1,0.99791676,Black,Black,True
+1,1,0.98595953,Black,Black,True
+1,1,0.99001783,Black,Black,True
+1,1,0.9999733,Black,Black,True
+1,1,0.98425907,Black,Black,True
+1,1,0.9999291,Black,Black,True
+1,1,0.9970884,Black,Black,True
+1,1,0.9997074,Black,Black,True
+1,1,0.99328023,Black,Black,True
+1,1,0.72580224,Black,Black,True
+1,1,0.9998572,Black,Black,True
+1,1,0.99999154,Black,Black,True
+1,1,0.94848126,Black,Black,True
+1,1,0.48612005,Black,Black,True
+1,1,0.9999504,Black,Black,True
+1,1,0.99995375,Black,Black,True
+1,1,0.98833394,Black,Black,True
+1,1,0.9999981,Black,Black,True
+1,1,0.999469,Black,Black,True
+1,1,0.9989837,Black,Black,True
+1,1,0.99999905,Black,Black,True
+1,1,0.99978834,Black,Black,True
+1,1,0.9983382,Black,Black,True
+1,1,0.995161,Black,Black,True
+1,1,0.99875104,Black,Black,True
+1,1,0.99587065,Black,Black,True
+1,1,0.99965096,Black,Black,True
+1,1,0.9972748,Black,Black,True
+1,1,0.9996959,Black,Black,True
+1,1,0.99998605,Black,Black,True
+1,1,0.9988657,Black,Black,True
+1,1,0.99996126,Black,Black,True
+1,1,0.98790926,Black,Black,True
+2,1,0.7844392,Chalky,Black,False
+2,1,0.6273643,Chalky,Black,False
+2,2,0.9999348,Chalky,Chalky,True
+2,2,0.999997,Chalky,Chalky,True
+2,2,0.999974,Chalky,Chalky,True
+2,2,0.99995446,Chalky,Chalky,True
+2,2,0.99954444,Chalky,Chalky,True
+2,2,0.9993031,Chalky,Chalky,True
+2,2,0.99999833,Chalky,Chalky,True
+2,2,0.9999691,Chalky,Chalky,True
+2,2,0.99998736,Chalky,Chalky,True
+2,2,0.99999845,Chalky,Chalky,True
+2,2,0.9998035,Chalky,Chalky,True
+2,2,0.99986494,Chalky,Chalky,True
+2,2,0.999902,Chalky,Chalky,True
+2,2,0.9996747,Chalky,Chalky,True
+2,2,0.9999349,Chalky,Chalky,True
+2,2,0.9987822,Chalky,Chalky,True
+2,2,0.98343444,Chalky,Chalky,True
+2,2,0.9992693,Chalky,Chalky,True
+2,2,0.9995141,Chalky,Chalky,True
+2,2,0.99983895,Chalky,Chalky,True
+2,2,0.9990927,Chalky,Chalky,True
+2,2,0.9966125,Chalky,Chalky,True
+2,2,0.99964464,Chalky,Chalky,True
+2,2,0.99873894,Chalky,Chalky,True
+2,6,0.49104753,Chalky,Sand,False
+2,2,0.9944728,Chalky,Chalky,True
+2,2,0.99915123,Chalky,Chalky,True
+2,2,0.9999957,Chalky,Chalky,True
+2,2,0.9999776,Chalky,Chalky,True
+2,2,0.99995255,Chalky,Chalky,True
+2,2,0.99998677,Chalky,Chalky,True
+2,2,0.9999758,Chalky,Chalky,True
+2,2,0.99998295,Chalky,Chalky,True
+2,2,0.9999908,Chalky,Chalky,True
+2,2,0.9999865,Chalky,Chalky,True
+2,2,0.99999106,Chalky,Chalky,True
+2,2,0.9999672,Chalky,Chalky,True
+2,2,0.99999154,Chalky,Chalky,True
+2,2,0.9772315,Chalky,Chalky,True
+2,2,0.9097985,Chalky,Chalky,True
+2,2,0.99998534,Chalky,Chalky,True
+2,2,0.99968076,Chalky,Chalky,True
+2,2,0.99970955,Chalky,Chalky,True
+2,2,0.9886984,Chalky,Chalky,True
+2,2,0.9979911,Chalky,Chalky,True
+2,2,0.9996432,Chalky,Chalky,True
+2,2,0.9973443,Chalky,Chalky,True
+2,2,0.99999785,Chalky,Chalky,True
+2,2,0.99997294,Chalky,Chalky,True
+2,2,0.9998952,Chalky,Chalky,True
+2,2,0.9999701,Chalky,Chalky,True
+2,2,0.99976414,Chalky,Chalky,True
+2,2,0.999843,Chalky,Chalky,True
+2,2,0.99997437,Chalky,Chalky,True
+2,2,0.99975234,Chalky,Chalky,True
+2,2,0.99999034,Chalky,Chalky,True
+2,2,0.9988726,Chalky,Chalky,True
+2,2,0.99968135,Chalky,Chalky,True
+2,2,0.9996679,Chalky,Chalky,True
+2,2,0.99941325,Chalky,Chalky,True
+2,2,0.99984074,Chalky,Chalky,True
+2,2,0.9997316,Chalky,Chalky,True
+2,2,0.9972687,Chalky,Chalky,True
+2,2,0.9980883,Chalky,Chalky,True
+2,2,0.9962961,Chalky,Chalky,True
+2,2,0.9943023,Chalky,Chalky,True
+2,2,0.98992413,Chalky,Chalky,True
+2,2,0.99381316,Chalky,Chalky,True
+2,2,0.9944353,Chalky,Chalky,True
+2,2,0.98949265,Chalky,Chalky,True
+2,2,0.9910767,Chalky,Chalky,True
+2,2,0.9944885,Chalky,Chalky,True
+2,2,0.9947584,Chalky,Chalky,True
+2,2,0.9939903,Chalky,Chalky,True
+2,2,0.99985564,Chalky,Chalky,True
+2,2,0.9890665,Chalky,Chalky,True
+2,2,0.87685513,Chalky,Chalky,True
+2,2,0.9992206,Chalky,Chalky,True
+2,2,0.9940195,Chalky,Chalky,True
+2,2,0.9996493,Chalky,Chalky,True
+2,2,0.9995382,Chalky,Chalky,True
+2,2,0.9879494,Chalky,Chalky,True
+2,2,0.9999019,Chalky,Chalky,True
+2,2,0.99500304,Chalky,Chalky,True
+2,2,0.9999318,Chalky,Chalky,True
+2,2,0.99860686,Chalky,Chalky,True
+2,2,0.99998856,Chalky,Chalky,True
+2,2,0.99606484,Chalky,Chalky,True
+2,2,0.98584795,Chalky,Chalky,True
+2,2,0.9999956,Chalky,Chalky,True
+2,2,0.9908035,Chalky,Chalky,True
+2,2,0.9664052,Chalky,Chalky,True
+2,2,0.9985617,Chalky,Chalky,True
+2,2,0.99196,Chalky,Chalky,True
+2,6,0.72768706,Chalky,Sand,False
+2,2,0.9983204,Chalky,Chalky,True
+2,2,0.99999547,Chalky,Chalky,True
+2,2,0.9991672,Chalky,Chalky,True
+2,2,0.9999416,Chalky,Chalky,True
+2,2,0.9995016,Chalky,Chalky,True
+2,2,0.9980996,Chalky,Chalky,True
+2,2,0.99812764,Chalky,Chalky,True
+2,2,0.9999589,Chalky,Chalky,True
+2,2,0.99963415,Chalky,Chalky,True
+2,2,0.99954635,Chalky,Chalky,True
+2,2,0.99962866,Chalky,Chalky,True
+2,7,0.7198058,Chalky,Silt,False
+2,2,0.9999807,Chalky,Chalky,True
+2,2,0.99925524,Chalky,Chalky,True
+2,2,0.9999453,Chalky,Chalky,True
+2,2,0.99993896,Chalky,Chalky,True
+2,2,0.9997049,Chalky,Chalky,True
+2,2,0.7575126,Chalky,Chalky,True
+2,2,0.71037114,Chalky,Chalky,True
+2,3,0.56358796,Chalky,Clay soil,False
+2,1,0.8708704,Chalky,Black,False
+2,2,0.99998844,Chalky,Chalky,True
+2,2,0.99994886,Chalky,Chalky,True
+2,2,0.99984205,Chalky,Chalky,True
+2,2,0.99993193,Chalky,Chalky,True
+2,2,0.99995327,Chalky,Chalky,True
+2,2,0.9999945,Chalky,Chalky,True
+2,2,0.9987311,Chalky,Chalky,True
+2,2,0.99981505,Chalky,Chalky,True
+2,2,0.9996196,Chalky,Chalky,True
+2,2,0.83776903,Chalky,Chalky,True
+2,2,0.66250473,Chalky,Chalky,True
+2,0,0.47113845,Chalky,Alluvial soil,False
+2,2,0.6414026,Chalky,Chalky,True
+2,2,0.99901104,Chalky,Chalky,True
+2,2,0.99995077,Chalky,Chalky,True
+2,2,0.9999522,Chalky,Chalky,True
+2,2,0.9960522,Chalky,Chalky,True
+2,2,0.9999913,Chalky,Chalky,True
+2,2,0.9997621,Chalky,Chalky,True
+2,2,0.9995697,Chalky,Chalky,True
+2,2,0.9999608,Chalky,Chalky,True
+2,2,0.9999894,Chalky,Chalky,True
+2,2,0.9999726,Chalky,Chalky,True
+2,2,0.9987696,Chalky,Chalky,True
+2,2,0.99992526,Chalky,Chalky,True
+2,2,0.9999696,Chalky,Chalky,True
+2,2,0.99994683,Chalky,Chalky,True
+2,2,0.99998724,Chalky,Chalky,True
+2,2,0.99970156,Chalky,Chalky,True
+2,2,0.999907,Chalky,Chalky,True
+2,2,0.9987828,Chalky,Chalky,True
+2,2,0.99966526,Chalky,Chalky,True
+2,2,0.92942345,Chalky,Chalky,True
+2,2,0.9401532,Chalky,Chalky,True
+2,2,0.99545324,Chalky,Chalky,True
+2,2,0.94928783,Chalky,Chalky,True
+2,2,0.9870618,Chalky,Chalky,True
+2,2,0.98736596,Chalky,Chalky,True
+2,2,0.99995065,Chalky,Chalky,True
+2,2,0.9993119,Chalky,Chalky,True
+2,2,0.9874708,Chalky,Chalky,True
+2,2,0.99761885,Chalky,Chalky,True
+2,2,0.99980325,Chalky,Chalky,True
+3,3,0.9960502,Clay soil,Clay soil,True
+3,3,0.81782925,Clay soil,Clay soil,True
+3,3,0.99837023,Clay soil,Clay soil,True
+3,3,0.99995124,Clay soil,Clay soil,True
+3,3,0.9014248,Clay soil,Clay soil,True
+3,3,0.9998499,Clay soil,Clay soil,True
+3,3,0.99309134,Clay soil,Clay soil,True
+3,3,0.39328364,Clay soil,Clay soil,True
+3,3,0.9873209,Clay soil,Clay soil,True
+3,3,0.9610136,Clay soil,Clay soil,True
+3,0,0.6838302,Clay soil,Alluvial soil,False
+3,3,0.9927201,Clay soil,Clay soil,True
+3,3,0.5454174,Clay soil,Clay soil,True
+3,3,0.98706913,Clay soil,Clay soil,True
+3,3,0.9937099,Clay soil,Clay soil,True
+3,3,0.7678868,Clay soil,Clay soil,True
+3,0,0.53912514,Clay soil,Alluvial soil,False
+3,3,0.7791359,Clay soil,Clay soil,True
+3,3,0.76771,Clay soil,Clay soil,True
+3,3,0.97023845,Clay soil,Clay soil,True
+3,3,0.99826187,Clay soil,Clay soil,True
+3,3,0.7954095,Clay soil,Clay soil,True
+3,3,0.9992773,Clay soil,Clay soil,True
+3,3,0.9993148,Clay soil,Clay soil,True
+3,3,0.96291155,Clay soil,Clay soil,True
+3,3,0.81261903,Clay soil,Clay soil,True
+3,3,0.9993125,Clay soil,Clay soil,True
+3,3,0.99963605,Clay soil,Clay soil,True
+3,3,0.99923635,Clay soil,Clay soil,True
+3,3,0.99997866,Clay soil,Clay soil,True
+3,3,0.9999088,Clay soil,Clay soil,True
+3,3,0.9995442,Clay soil,Clay soil,True
+3,3,0.99981254,Clay soil,Clay soil,True
+3,3,0.9989139,Clay soil,Clay soil,True
+3,3,0.99955183,Clay soil,Clay soil,True
+3,3,0.9978016,Clay soil,Clay soil,True
+3,3,0.9983962,Clay soil,Clay soil,True
+3,3,0.99619234,Clay soil,Clay soil,True
+3,3,0.9998801,Clay soil,Clay soil,True
+3,3,0.99975103,Clay soil,Clay soil,True
+3,3,0.9975923,Clay soil,Clay soil,True
+3,3,0.9986136,Clay soil,Clay soil,True
+3,3,0.7862688,Clay soil,Clay soil,True
+3,3,0.9860097,Clay soil,Clay soil,True
+3,3,0.99080175,Clay soil,Clay soil,True
+3,3,0.9710882,Clay soil,Clay soil,True
+3,3,0.98082364,Clay soil,Clay soil,True
+3,0,0.90836096,Clay soil,Alluvial soil,False
+3,3,0.99896216,Clay soil,Clay soil,True
+3,3,0.9996445,Clay soil,Clay soil,True
+3,3,0.99023753,Clay soil,Clay soil,True
+3,3,0.9988714,Clay soil,Clay soil,True
+3,3,0.99990666,Clay soil,Clay soil,True
+3,3,0.996012,Clay soil,Clay soil,True
+3,3,0.999496,Clay soil,Clay soil,True
+3,3,0.9996051,Clay soil,Clay soil,True
+3,3,0.9973732,Clay soil,Clay soil,True
+3,3,0.999629,Clay soil,Clay soil,True
+3,3,0.99319,Clay soil,Clay soil,True
+3,3,0.9923389,Clay soil,Clay soil,True
+3,3,0.99651647,Clay soil,Clay soil,True
+3,3,0.9697879,Clay soil,Clay soil,True
+3,3,0.9710996,Clay soil,Clay soil,True
+3,3,0.9993567,Clay soil,Clay soil,True
+3,3,0.99976367,Clay soil,Clay soil,True
+3,3,0.9969598,Clay soil,Clay soil,True
+3,3,0.97913796,Clay soil,Clay soil,True
+3,3,0.9983646,Clay soil,Clay soil,True
+3,2,0.5643097,Clay soil,Chalky,False
+3,3,0.9996424,Clay soil,Clay soil,True
+3,3,0.97369653,Clay soil,Clay soil,True
+3,3,0.9917337,Clay soil,Clay soil,True
+3,3,0.98797417,Clay soil,Clay soil,True
+3,3,0.9999653,Clay soil,Clay soil,True
+3,3,0.99798405,Clay soil,Clay soil,True
+3,3,0.99977213,Clay soil,Clay soil,True
+3,0,0.8265987,Clay soil,Alluvial soil,False
+3,3,0.9939254,Clay soil,Clay soil,True
+3,3,0.9994036,Clay soil,Clay soil,True
+3,3,0.9978878,Clay soil,Clay soil,True
+3,3,0.762912,Clay soil,Clay soil,True
+3,3,0.9792028,Clay soil,Clay soil,True
+3,3,0.9920101,Clay soil,Clay soil,True
+3,3,0.7537756,Clay soil,Clay soil,True
+3,3,0.991385,Clay soil,Clay soil,True
+3,3,0.99980646,Clay soil,Clay soil,True
+3,3,0.99968195,Clay soil,Clay soil,True
+3,3,0.999355,Clay soil,Clay soil,True
+3,3,0.9934371,Clay soil,Clay soil,True
+3,3,0.999605,Clay soil,Clay soil,True
+3,3,0.99993205,Clay soil,Clay soil,True
+3,3,0.99991226,Clay soil,Clay soil,True
+3,3,0.99982566,Clay soil,Clay soil,True
+3,3,0.57327336,Clay soil,Clay soil,True
+3,0,0.793702,Clay soil,Alluvial soil,False
+3,3,0.95541906,Clay soil,Clay soil,True
+3,3,0.8264289,Clay soil,Clay soil,True
+3,3,0.99929917,Clay soil,Clay soil,True
+3,3,0.99716717,Clay soil,Clay soil,True
+3,3,0.9702482,Clay soil,Clay soil,True
+3,3,0.99979407,Clay soil,Clay soil,True
+3,3,0.99779344,Clay soil,Clay soil,True
+3,1,0.5562369,Clay soil,Black,False
+3,0,0.61842924,Clay soil,Alluvial soil,False
+3,3,0.9920431,Clay soil,Clay soil,True
+3,3,0.6697085,Clay soil,Clay soil,True
+3,3,0.99883276,Clay soil,Clay soil,True
+3,3,0.9070606,Clay soil,Clay soil,True
+3,3,0.9441101,Clay soil,Clay soil,True
+3,3,0.9948915,Clay soil,Clay soil,True
+3,3,0.99972636,Clay soil,Clay soil,True
+3,3,0.7460971,Clay soil,Clay soil,True
+3,3,0.99965453,Clay soil,Clay soil,True
+3,3,0.9551632,Clay soil,Clay soil,True
+3,3,0.97590804,Clay soil,Clay soil,True
+3,3,0.99874395,Clay soil,Clay soil,True
+3,3,0.9886756,Clay soil,Clay soil,True
+3,3,0.99904543,Clay soil,Clay soil,True
+3,3,0.99758625,Clay soil,Clay soil,True
+3,3,0.9998971,Clay soil,Clay soil,True
+3,3,0.9998976,Clay soil,Clay soil,True
+3,3,0.9997805,Clay soil,Clay soil,True
+3,3,0.99887544,Clay soil,Clay soil,True
+3,3,0.9981846,Clay soil,Clay soil,True
+3,3,0.99945813,Clay soil,Clay soil,True
+3,3,0.9994425,Clay soil,Clay soil,True
+3,3,0.99617517,Clay soil,Clay soil,True
+3,3,0.9990644,Clay soil,Clay soil,True
+3,3,0.99717903,Clay soil,Clay soil,True
+3,3,0.9970818,Clay soil,Clay soil,True
+3,3,0.943262,Clay soil,Clay soil,True
+3,3,0.99055696,Clay soil,Clay soil,True
+3,3,0.99422777,Clay soil,Clay soil,True
+3,3,0.9984302,Clay soil,Clay soil,True
+3,3,0.99799144,Clay soil,Clay soil,True
+3,3,0.9967514,Clay soil,Clay soil,True
+3,3,0.98495483,Clay soil,Clay soil,True
+3,3,0.998072,Clay soil,Clay soil,True
+3,3,0.999828,Clay soil,Clay soil,True
+3,3,0.56030464,Clay soil,Clay soil,True
+3,3,0.7728835,Clay soil,Clay soil,True
+3,3,0.9708664,Clay soil,Clay soil,True
+4,4,0.99747247,Mary,Mary,True
+4,4,0.9882973,Mary,Mary,True
+4,4,0.9997241,Mary,Mary,True
+4,4,0.99372005,Mary,Mary,True
+4,4,0.9914765,Mary,Mary,True
+4,4,0.9861794,Mary,Mary,True
+4,4,0.9832691,Mary,Mary,True
+4,4,0.9812965,Mary,Mary,True
+4,4,0.99881446,Mary,Mary,True
+4,4,0.9994729,Mary,Mary,True
+4,4,0.9975533,Mary,Mary,True
+4,4,0.9973718,Mary,Mary,True
+4,4,0.9999269,Mary,Mary,True
+4,4,0.99995637,Mary,Mary,True
+4,4,0.9972397,Mary,Mary,True
+4,4,0.99992347,Mary,Mary,True
+4,4,0.9998628,Mary,Mary,True
+4,4,0.99998367,Mary,Mary,True
+4,4,0.9999,Mary,Mary,True
+4,4,0.9988656,Mary,Mary,True
+4,4,0.9979482,Mary,Mary,True
+4,4,0.94287926,Mary,Mary,True
+4,4,0.9624702,Mary,Mary,True
+4,4,0.99937683,Mary,Mary,True
+4,4,0.9956001,Mary,Mary,True
+4,4,0.99993384,Mary,Mary,True
+4,4,0.99952054,Mary,Mary,True
+4,4,0.998939,Mary,Mary,True
+4,4,0.97315705,Mary,Mary,True
+4,4,0.99997187,Mary,Mary,True
+4,4,0.9989058,Mary,Mary,True
+4,4,0.9978631,Mary,Mary,True
+4,4,0.99933654,Mary,Mary,True
+4,6,0.94878083,Mary,Sand,False
+4,4,0.9999964,Mary,Mary,True
+4,4,1.0,Mary,Mary,True
+4,4,0.9999478,Mary,Mary,True
+4,4,0.99998784,Mary,Mary,True
+4,4,0.9999746,Mary,Mary,True
+4,4,0.99982834,Mary,Mary,True
+4,4,0.9999676,Mary,Mary,True
+4,4,0.99999595,Mary,Mary,True
+4,4,0.99988425,Mary,Mary,True
+4,4,0.9996282,Mary,Mary,True
+4,4,0.9999995,Mary,Mary,True
+4,4,0.999992,Mary,Mary,True
+4,4,0.99997437,Mary,Mary,True
+4,4,0.99984527,Mary,Mary,True
+4,4,0.99999714,Mary,Mary,True
+4,4,0.99987006,Mary,Mary,True
+4,4,0.9999267,Mary,Mary,True
+4,4,0.99999833,Mary,Mary,True
+4,4,0.9999896,Mary,Mary,True
+4,4,0.99986863,Mary,Mary,True
+4,4,0.9999944,Mary,Mary,True
+4,4,0.9999709,Mary,Mary,True
+4,4,0.99999607,Mary,Mary,True
+4,4,0.9999995,Mary,Mary,True
+4,4,0.9996673,Mary,Mary,True
+4,4,0.99991465,Mary,Mary,True
+4,4,0.99984217,Mary,Mary,True
+4,4,0.99998283,Mary,Mary,True
+4,4,0.9999976,Mary,Mary,True
+4,4,0.99980277,Mary,Mary,True
+4,4,0.99975437,Mary,Mary,True
+4,4,0.99988735,Mary,Mary,True
+4,4,0.99940443,Mary,Mary,True
+4,4,0.99418396,Mary,Mary,True
+4,4,0.9999896,Mary,Mary,True
+4,4,0.9999974,Mary,Mary,True
+4,4,0.99829024,Mary,Mary,True
+4,4,0.995909,Mary,Mary,True
+4,4,0.9996878,Mary,Mary,True
+4,4,0.99881065,Mary,Mary,True
+4,4,0.9993979,Mary,Mary,True
+4,4,0.7082631,Mary,Mary,True
+4,4,0.9888405,Mary,Mary,True
+4,4,0.99989235,Mary,Mary,True
+4,4,0.9997285,Mary,Mary,True
+4,4,0.9955511,Mary,Mary,True
+4,4,0.9878099,Mary,Mary,True
+4,4,0.9970651,Mary,Mary,True
+4,4,0.7531418,Mary,Mary,True
+4,4,0.9966556,Mary,Mary,True
+4,4,0.9998159,Mary,Mary,True
+4,4,0.9867437,Mary,Mary,True
+4,4,0.9999678,Mary,Mary,True
+4,4,0.99899584,Mary,Mary,True
+4,4,0.99968827,Mary,Mary,True
+4,4,0.9531337,Mary,Mary,True
+4,4,0.99862754,Mary,Mary,True
+4,4,0.9999343,Mary,Mary,True
+4,4,0.9969285,Mary,Mary,True
+4,4,0.9999964,Mary,Mary,True
+4,4,0.9995277,Mary,Mary,True
+4,4,0.9959657,Mary,Mary,True
+4,4,0.9994066,Mary,Mary,True
+4,4,0.999846,Mary,Mary,True
+4,4,0.999446,Mary,Mary,True
+4,4,0.999373,Mary,Mary,True
+4,4,0.9999132,Mary,Mary,True
+4,4,0.9998983,Mary,Mary,True
+4,4,0.9728928,Mary,Mary,True
+4,4,0.9750997,Mary,Mary,True
+4,4,0.9999907,Mary,Mary,True
+4,4,0.9951267,Mary,Mary,True
+4,4,0.99977094,Mary,Mary,True
+4,4,0.9998838,Mary,Mary,True
+4,4,0.9947271,Mary,Mary,True
+4,4,0.99747145,Mary,Mary,True
+4,4,0.9999306,Mary,Mary,True
+4,4,0.9723732,Mary,Mary,True
+4,4,0.99969685,Mary,Mary,True
+4,4,0.99822575,Mary,Mary,True
+4,4,0.9907924,Mary,Mary,True
+4,4,0.99986804,Mary,Mary,True
+4,4,0.9997918,Mary,Mary,True
+4,4,0.9999497,Mary,Mary,True
+4,4,0.99967456,Mary,Mary,True
+4,4,0.99994767,Mary,Mary,True
+4,4,0.9761271,Mary,Mary,True
+4,4,0.9998554,Mary,Mary,True
+4,4,0.9946174,Mary,Mary,True
+4,4,0.9867338,Mary,Mary,True
+4,4,0.99341923,Mary,Mary,True
+4,4,0.98882014,Mary,Mary,True
+4,4,0.99938965,Mary,Mary,True
+4,4,0.99747145,Mary,Mary,True
+4,4,0.9977028,Mary,Mary,True
+4,4,0.9990085,Mary,Mary,True
+4,4,0.99998045,Mary,Mary,True
+4,4,0.99950695,Mary,Mary,True
+4,4,0.46584216,Mary,Mary,True
+4,2,0.61841613,Mary,Chalky,False
+4,4,0.99981004,Mary,Mary,True
+4,4,0.9660215,Mary,Mary,True
+4,4,0.99907184,Mary,Mary,True
+4,4,0.99527884,Mary,Mary,True
+4,4,0.9999981,Mary,Mary,True
+4,6,0.55099267,Mary,Sand,False
+4,4,0.99731725,Mary,Mary,True
+4,4,0.9999659,Mary,Mary,True
+4,4,0.99999917,Mary,Mary,True
+4,4,0.99992275,Mary,Mary,True
+4,4,0.99995697,Mary,Mary,True
+4,4,0.9999448,Mary,Mary,True
+4,4,0.9998628,Mary,Mary,True
+4,4,0.9932473,Mary,Mary,True
+4,4,0.99982613,Mary,Mary,True
+4,4,0.71478343,Mary,Mary,True
+4,4,0.99989283,Mary,Mary,True
+4,4,0.9999957,Mary,Mary,True
+4,4,0.9994092,Mary,Mary,True
+4,4,0.9993587,Mary,Mary,True
+4,4,0.9998241,Mary,Mary,True
+4,4,0.9997595,Mary,Mary,True
+4,4,0.9997297,Mary,Mary,True
+4,4,0.9995591,Mary,Mary,True
+4,4,0.5182285,Mary,Mary,True
+4,4,0.998898,Mary,Mary,True
+4,4,0.9999651,Mary,Mary,True
+4,4,0.9956631,Mary,Mary,True
+4,4,0.99986005,Mary,Mary,True
+4,4,0.93041253,Mary,Mary,True
+4,4,0.99969816,Mary,Mary,True
+4,4,0.9978689,Mary,Mary,True
+4,4,0.99951804,Mary,Mary,True
+4,4,0.9994331,Mary,Mary,True
+4,4,0.9989774,Mary,Mary,True
+4,4,0.9999887,Mary,Mary,True
+5,5,0.99951947,Red soil,Red soil,True
+5,5,0.99475205,Red soil,Red soil,True
+5,5,0.9992217,Red soil,Red soil,True
+5,5,0.8816942,Red soil,Red soil,True
+5,5,0.9998932,Red soil,Red soil,True
+5,5,0.99999297,Red soil,Red soil,True
+5,5,0.99979097,Red soil,Red soil,True
+5,5,0.9997011,Red soil,Red soil,True
+5,5,0.99841607,Red soil,Red soil,True
+5,5,0.99778914,Red soil,Red soil,True
+5,5,0.9794016,Red soil,Red soil,True
+5,5,0.9997185,Red soil,Red soil,True
+5,5,0.9995977,Red soil,Red soil,True
+5,5,0.9969772,Red soil,Red soil,True
+5,5,0.9985044,Red soil,Red soil,True
+5,5,0.7217846,Red soil,Red soil,True
+5,5,0.99691784,Red soil,Red soil,True
+5,5,0.99982625,Red soil,Red soil,True
+5,3,0.82017076,Red soil,Clay soil,False
+5,5,0.97888786,Red soil,Red soil,True
+5,5,0.9842424,Red soil,Red soil,True
+5,5,0.99938965,Red soil,Red soil,True
+5,5,1.0,Red soil,Red soil,True
+5,5,0.9999999,Red soil,Red soil,True
+5,5,0.999998,Red soil,Red soil,True
+5,5,0.9999659,Red soil,Red soil,True
+5,5,0.99999964,Red soil,Red soil,True
+5,5,0.998055,Red soil,Red soil,True
+5,5,0.9063774,Red soil,Red soil,True
+5,5,1.0,Red soil,Red soil,True
+5,5,0.99993324,Red soil,Red soil,True
+5,5,0.99999356,Red soil,Red soil,True
+5,5,0.9999927,Red soil,Red soil,True
+5,5,0.9992599,Red soil,Red soil,True
+5,5,0.99999154,Red soil,Red soil,True
+5,5,0.9976566,Red soil,Red soil,True
+5,5,0.9998061,Red soil,Red soil,True
+5,5,0.99999166,Red soil,Red soil,True
+5,1,0.62914,Red soil,Black,False
+5,5,0.9999527,Red soil,Red soil,True
+5,5,0.97527766,Red soil,Red soil,True
+5,5,0.99885976,Red soil,Red soil,True
+5,5,0.9999889,Red soil,Red soil,True
+5,5,0.9999993,Red soil,Red soil,True
+5,5,0.9999913,Red soil,Red soil,True
+5,5,0.99934417,Red soil,Red soil,True
+5,5,0.99984217,Red soil,Red soil,True
+5,5,0.9999068,Red soil,Red soil,True
+5,5,0.99999976,Red soil,Red soil,True
+5,5,0.9996859,Red soil,Red soil,True
+5,5,0.9998568,Red soil,Red soil,True
+5,5,0.9990277,Red soil,Red soil,True
+5,5,0.9997048,Red soil,Red soil,True
+5,5,0.99824834,Red soil,Red soil,True
+5,5,0.6666628,Red soil,Red soil,True
+5,5,0.999982,Red soil,Red soil,True
+5,5,0.9999982,Red soil,Red soil,True
+5,5,0.99999976,Red soil,Red soil,True
+5,5,0.9999709,Red soil,Red soil,True
+5,5,0.96204054,Red soil,Red soil,True
+5,5,0.9983662,Red soil,Red soil,True
+5,5,0.99975556,Red soil,Red soil,True
+5,5,0.99939466,Red soil,Red soil,True
+5,5,0.99689496,Red soil,Red soil,True
+5,5,0.99753225,Red soil,Red soil,True
+5,5,0.9997693,Red soil,Red soil,True
+5,5,0.9994586,Red soil,Red soil,True
+5,5,0.9994499,Red soil,Red soil,True
+5,5,0.99839634,Red soil,Red soil,True
+5,5,0.99965656,Red soil,Red soil,True
+5,5,0.99998665,Red soil,Red soil,True
+5,5,0.48593834,Red soil,Red soil,True
+5,5,0.9999825,Red soil,Red soil,True
+5,5,0.9999939,Red soil,Red soil,True
+5,5,0.9999993,Red soil,Red soil,True
+5,5,0.9935129,Red soil,Red soil,True
+5,5,0.9933135,Red soil,Red soil,True
+5,5,0.99384284,Red soil,Red soil,True
+5,5,0.99910706,Red soil,Red soil,True
+5,5,0.97471726,Red soil,Red soil,True
+5,5,0.9968586,Red soil,Red soil,True
+5,5,0.9936359,Red soil,Red soil,True
+5,5,0.9999968,Red soil,Red soil,True
+5,5,0.9996774,Red soil,Red soil,True
+5,5,0.99981064,Red soil,Red soil,True
+5,5,0.99985635,Red soil,Red soil,True
+5,5,0.80074227,Red soil,Red soil,True
+5,5,0.99997044,Red soil,Red soil,True
+5,5,0.999995,Red soil,Red soil,True
+5,5,0.9999969,Red soil,Red soil,True
+5,5,0.9984139,Red soil,Red soil,True
+5,5,0.9952909,Red soil,Red soil,True
+5,5,0.999962,Red soil,Red soil,True
+5,5,0.9999999,Red soil,Red soil,True
+5,5,0.9999455,Red soil,Red soil,True
+5,5,0.996418,Red soil,Red soil,True
+5,5,0.99999905,Red soil,Red soil,True
+5,5,0.992878,Red soil,Red soil,True
+5,5,0.99998283,Red soil,Red soil,True
+5,5,0.99963284,Red soil,Red soil,True
+5,5,0.9909883,Red soil,Red soil,True
+5,5,0.99977237,Red soil,Red soil,True
+5,5,0.999678,Red soil,Red soil,True
+5,5,0.99999404,Red soil,Red soil,True
+5,5,0.9883385,Red soil,Red soil,True
+5,5,0.9999982,Red soil,Red soil,True
+5,5,0.9998536,Red soil,Red soil,True
+5,5,0.99215454,Red soil,Red soil,True
+5,5,0.998204,Red soil,Red soil,True
+5,5,1.0,Red soil,Red soil,True
+5,5,0.9989936,Red soil,Red soil,True
+5,5,0.9999999,Red soil,Red soil,True
+5,5,0.9890499,Red soil,Red soil,True
+5,5,0.9999981,Red soil,Red soil,True
+5,5,1.0,Red soil,Red soil,True
+5,5,0.99976486,Red soil,Red soil,True
+5,5,0.9994752,Red soil,Red soil,True
+5,5,0.99999905,Red soil,Red soil,True
+5,5,0.9968719,Red soil,Red soil,True
+5,5,0.99962986,Red soil,Red soil,True
+5,5,0.9963259,Red soil,Red soil,True
+5,5,0.9999888,Red soil,Red soil,True
+5,5,0.7533176,Red soil,Red soil,True
+5,5,0.9998883,Red soil,Red soil,True
+5,5,0.99905497,Red soil,Red soil,True
+5,5,0.9999999,Red soil,Red soil,True
+5,5,0.9998122,Red soil,Red soil,True
+5,5,0.9976331,Red soil,Red soil,True
+5,5,0.9997751,Red soil,Red soil,True
+5,5,0.9948382,Red soil,Red soil,True
+5,5,0.66965634,Red soil,Red soil,True
+5,5,0.9999552,Red soil,Red soil,True
+5,5,0.9980128,Red soil,Red soil,True
+5,5,0.99999917,Red soil,Red soil,True
+5,5,0.99996305,Red soil,Red soil,True
+5,5,0.6061986,Red soil,Red soil,True
+5,5,0.9999434,Red soil,Red soil,True
+5,5,0.99873227,Red soil,Red soil,True
+5,3,0.96075,Red soil,Clay soil,False
+5,3,0.98612404,Red soil,Clay soil,False
+5,5,0.9977047,Red soil,Red soil,True
+5,5,0.7411501,Red soil,Red soil,True
+5,5,0.99673045,Red soil,Red soil,True
+5,5,0.9970811,Red soil,Red soil,True
+5,5,0.99979013,Red soil,Red soil,True
+5,5,0.99999726,Red soil,Red soil,True
+5,5,0.9999982,Red soil,Red soil,True
+5,5,0.9999993,Red soil,Red soil,True
+5,5,0.99940574,Red soil,Red soil,True
+5,5,0.9996892,Red soil,Red soil,True
+5,5,0.9999472,Red soil,Red soil,True
+5,5,0.9999974,Red soil,Red soil,True
+5,1,0.8281956,Red soil,Black,False
+5,5,0.9998958,Red soil,Red soil,True
+5,5,0.99998426,Red soil,Red soil,True
+5,5,0.99999976,Red soil,Red soil,True
+5,5,0.99976057,Red soil,Red soil,True
+5,5,0.9999454,Red soil,Red soil,True
+5,5,0.99994576,Red soil,Red soil,True
+5,5,0.9895789,Red soil,Red soil,True
+5,5,0.98813105,Red soil,Red soil,True
+5,5,0.99996746,Red soil,Red soil,True
+5,5,0.9999751,Red soil,Red soil,True
+5,5,0.9999864,Red soil,Red soil,True
+5,5,0.92763543,Red soil,Red soil,True
+5,5,0.9999794,Red soil,Red soil,True
+5,5,0.9951656,Red soil,Red soil,True
+5,5,0.9999701,Red soil,Red soil,True
+5,5,0.99999356,Red soil,Red soil,True
+5,5,0.9999716,Red soil,Red soil,True
+5,5,0.5203099,Red soil,Red soil,True
+5,5,0.99923456,Red soil,Red soil,True
+5,5,0.99934655,Red soil,Red soil,True
+5,5,0.9996805,Red soil,Red soil,True
+5,5,0.9999721,Red soil,Red soil,True
+5,5,0.9999995,Red soil,Red soil,True
+5,5,0.99988353,Red soil,Red soil,True
+5,5,0.9999907,Red soil,Red soil,True
+5,5,0.9999858,Red soil,Red soil,True
+5,5,0.999997,Red soil,Red soil,True
+5,5,0.9999981,Red soil,Red soil,True
+5,5,0.9999993,Red soil,Red soil,True
+5,5,0.7261358,Red soil,Red soil,True
+5,5,0.9998074,Red soil,Red soil,True
+5,5,0.99999905,Red soil,Red soil,True
+5,5,0.9998337,Red soil,Red soil,True
+5,5,0.9958735,Red soil,Red soil,True
+5,5,0.99890804,Red soil,Red soil,True
+5,5,0.9914362,Red soil,Red soil,True
+5,5,0.99979264,Red soil,Red soil,True
+5,5,0.9999994,Red soil,Red soil,True
+5,5,0.99999845,Red soil,Red soil,True
+5,5,0.99999535,Red soil,Red soil,True
+5,5,0.9984819,Red soil,Red soil,True
+5,5,0.9963797,Red soil,Red soil,True
+5,5,0.99829286,Red soil,Red soil,True
+6,6,0.99982905,Sand,Sand,True
+6,6,0.9999467,Sand,Sand,True
+6,6,0.999511,Sand,Sand,True
+6,2,0.80868185,Sand,Chalky,False
+6,6,0.9995036,Sand,Sand,True
+6,6,0.9977964,Sand,Sand,True
+6,6,0.9997508,Sand,Sand,True
+6,6,0.99367744,Sand,Sand,True
+6,6,0.99620014,Sand,Sand,True
+6,6,0.98796,Sand,Sand,True
+6,6,0.98058563,Sand,Sand,True
+6,6,0.976934,Sand,Sand,True
+6,6,0.88807696,Sand,Sand,True
+6,6,0.9947248,Sand,Sand,True
+6,6,0.86272895,Sand,Sand,True
+6,6,0.9606488,Sand,Sand,True
+6,6,0.9914328,Sand,Sand,True
+6,6,0.85377246,Sand,Sand,True
+6,6,0.9909961,Sand,Sand,True
+6,6,0.9454621,Sand,Sand,True
+6,6,0.8703197,Sand,Sand,True
+6,6,0.96107197,Sand,Sand,True
+6,6,0.98474044,Sand,Sand,True
+6,6,0.98929214,Sand,Sand,True
+6,6,0.9895427,Sand,Sand,True
+6,6,0.99924254,Sand,Sand,True
+6,6,0.9993862,Sand,Sand,True
+6,6,0.99579924,Sand,Sand,True
+6,6,0.99841404,Sand,Sand,True
+6,6,0.999759,Sand,Sand,True
+6,6,0.9997862,Sand,Sand,True
+6,6,0.9999827,Sand,Sand,True
+6,6,0.9963426,Sand,Sand,True
+6,6,0.99999094,Sand,Sand,True
+6,6,0.99989057,Sand,Sand,True
+6,6,0.9998053,Sand,Sand,True
+6,6,0.99902916,Sand,Sand,True
+6,6,0.99961084,Sand,Sand,True
+6,6,0.98792076,Sand,Sand,True
+6,6,0.9912794,Sand,Sand,True
+6,6,0.9826027,Sand,Sand,True
+6,6,0.9934455,Sand,Sand,True
+6,6,0.99973553,Sand,Sand,True
+6,6,0.9996599,Sand,Sand,True
+6,6,0.9935662,Sand,Sand,True
+6,6,0.99958855,Sand,Sand,True
+6,6,0.9975943,Sand,Sand,True
+6,6,0.98787445,Sand,Sand,True
+6,6,0.99985754,Sand,Sand,True
+6,6,0.99292564,Sand,Sand,True
+6,6,0.9993753,Sand,Sand,True
+6,6,0.9971199,Sand,Sand,True
+6,6,0.9987921,Sand,Sand,True
+6,6,0.99603903,Sand,Sand,True
+6,6,0.9979352,Sand,Sand,True
+6,6,0.9974974,Sand,Sand,True
+6,6,0.9994492,Sand,Sand,True
+6,6,0.90332407,Sand,Sand,True
+6,6,0.9974468,Sand,Sand,True
+6,6,0.9977718,Sand,Sand,True
+6,6,0.97215605,Sand,Sand,True
+6,6,0.85973585,Sand,Sand,True
+6,6,0.7329812,Sand,Sand,True
+6,4,0.62332034,Sand,Mary,False
+6,6,0.99396753,Sand,Sand,True
+6,4,0.5269841,Sand,Mary,False
+6,6,0.8404299,Sand,Sand,True
+6,6,0.8297581,Sand,Sand,True
+6,6,0.98419833,Sand,Sand,True
+6,6,0.9970782,Sand,Sand,True
+6,4,0.63716304,Sand,Mary,False
+6,2,0.9977246,Sand,Chalky,False
+6,2,0.97824895,Sand,Chalky,False
+6,2,0.9692413,Sand,Chalky,False
+6,6,0.7523112,Sand,Sand,True
+6,6,0.954023,Sand,Sand,True
+6,6,0.6045667,Sand,Sand,True
+6,6,0.9610977,Sand,Sand,True
+6,6,0.9931797,Sand,Sand,True
+6,6,0.49976426,Sand,Sand,True
+6,6,0.9942426,Sand,Sand,True
+6,6,0.9997911,Sand,Sand,True
+6,6,0.98821324,Sand,Sand,True
+6,6,0.95534843,Sand,Sand,True
+6,6,0.9075307,Sand,Sand,True
+6,6,0.99934393,Sand,Sand,True
+6,4,0.5024528,Sand,Mary,False
+6,6,0.9973749,Sand,Sand,True
+6,2,0.5309016,Sand,Chalky,False
+6,6,0.99597,Sand,Sand,True
+6,6,0.96794295,Sand,Sand,True
+6,6,0.9982591,Sand,Sand,True
+6,6,0.97056437,Sand,Sand,True
+6,6,0.99979705,Sand,Sand,True
+6,6,0.99702793,Sand,Sand,True
+6,6,0.9999701,Sand,Sand,True
+6,6,0.99650097,Sand,Sand,True
+6,6,0.8072429,Sand,Sand,True
+6,6,0.5470608,Sand,Sand,True
+6,6,0.984885,Sand,Sand,True
+6,6,0.9984719,Sand,Sand,True
+6,6,0.991935,Sand,Sand,True
+6,6,0.9998853,Sand,Sand,True
+6,6,0.9739015,Sand,Sand,True
+6,6,0.9989525,Sand,Sand,True
+6,6,0.9976943,Sand,Sand,True
+6,6,0.7883468,Sand,Sand,True
+6,6,0.99724233,Sand,Sand,True
+6,6,0.98876053,Sand,Sand,True
+6,6,0.99786514,Sand,Sand,True
+6,6,0.9989825,Sand,Sand,True
+6,6,0.99974686,Sand,Sand,True
+6,6,0.93531924,Sand,Sand,True
+6,6,0.9999757,Sand,Sand,True
+6,6,0.9996681,Sand,Sand,True
+6,6,0.9996146,Sand,Sand,True
+6,6,0.9995395,Sand,Sand,True
+6,2,0.7247251,Sand,Chalky,False
+6,6,0.995069,Sand,Sand,True
+6,0,0.9955823,Sand,Alluvial soil,False
+6,6,0.99816483,Sand,Sand,True
+6,6,0.9998518,Sand,Sand,True
+6,6,0.99943274,Sand,Sand,True
+6,6,0.997965,Sand,Sand,True
+6,6,0.98656183,Sand,Sand,True
+6,6,0.9959621,Sand,Sand,True
+6,6,0.9846565,Sand,Sand,True
+6,6,0.98968863,Sand,Sand,True
+6,6,0.9976018,Sand,Sand,True
+6,6,0.99974984,Sand,Sand,True
+6,6,0.9993199,Sand,Sand,True
+6,6,0.9999361,Sand,Sand,True
+6,6,0.99991846,Sand,Sand,True
+6,6,0.97767776,Sand,Sand,True
+6,6,0.9306511,Sand,Sand,True
+6,6,0.9998198,Sand,Sand,True
+6,6,0.99913555,Sand,Sand,True
+6,6,0.9630629,Sand,Sand,True
+6,6,0.995546,Sand,Sand,True
+6,6,0.99616987,Sand,Sand,True
+6,6,0.998106,Sand,Sand,True
+6,6,0.9990932,Sand,Sand,True
+6,6,0.99574065,Sand,Sand,True
+6,6,0.9932601,Sand,Sand,True
+6,6,0.8759609,Sand,Sand,True
+6,6,0.9997279,Sand,Sand,True
+6,6,0.99866676,Sand,Sand,True
+6,6,0.9675317,Sand,Sand,True
+6,6,0.9985228,Sand,Sand,True
+6,6,0.5002776,Sand,Sand,True
+6,6,0.7512492,Sand,Sand,True
+6,6,0.9474802,Sand,Sand,True
+6,4,0.9665972,Sand,Mary,False
+6,6,0.993469,Sand,Sand,True
+6,6,0.99709463,Sand,Sand,True
+6,2,0.99632496,Sand,Chalky,False
+6,4,0.92797613,Sand,Mary,False
+6,2,0.96119344,Sand,Chalky,False
+6,6,0.98861027,Sand,Sand,True
+6,6,0.72801113,Sand,Sand,True
+6,4,0.90275997,Sand,Mary,False
+6,2,0.8052018,Sand,Chalky,False
+6,6,0.9979032,Sand,Sand,True
+6,0,0.71369094,Sand,Alluvial soil,False
+6,7,0.5129012,Sand,Silt,False
+6,6,0.98548466,Sand,Sand,True
+6,6,0.7706366,Sand,Sand,True
+6,4,0.9517644,Sand,Mary,False
+7,7,0.95639145,Silt,Silt,True
+7,7,0.9984713,Silt,Silt,True
+7,7,0.99990714,Silt,Silt,True
+7,7,0.99967206,Silt,Silt,True
+7,7,0.9996599,Silt,Silt,True
+7,7,0.99145585,Silt,Silt,True
+7,7,0.9836578,Silt,Silt,True
+7,7,0.58073807,Silt,Silt,True
+7,7,0.8965303,Silt,Silt,True
+7,7,0.9895662,Silt,Silt,True
+7,7,0.99999845,Silt,Silt,True
+7,7,0.9999918,Silt,Silt,True
+7,7,0.9999901,Silt,Silt,True
+7,7,0.99998844,Silt,Silt,True
+7,7,0.9999969,Silt,Silt,True
+7,7,0.99578804,Silt,Silt,True
+7,7,0.9999865,Silt,Silt,True
+7,7,0.99999774,Silt,Silt,True
+7,7,0.99983346,Silt,Silt,True
+7,7,0.9958326,Silt,Silt,True
+7,7,0.9996865,Silt,Silt,True
+7,7,0.9998512,Silt,Silt,True
+7,7,0.99942696,Silt,Silt,True
+7,7,0.9999409,Silt,Silt,True
+7,7,0.99999106,Silt,Silt,True
+7,7,0.9999696,Silt,Silt,True
+7,7,0.9999958,Silt,Silt,True
+7,7,0.99999964,Silt,Silt,True
+7,7,0.9999988,Silt,Silt,True
+7,7,0.9999665,Silt,Silt,True
+7,7,0.9981358,Silt,Silt,True
+7,7,0.9988011,Silt,Silt,True
+7,7,0.99511695,Silt,Silt,True
+7,7,0.99970764,Silt,Silt,True
+7,7,0.9985631,Silt,Silt,True
+7,7,0.99944514,Silt,Silt,True
+7,7,0.9999982,Silt,Silt,True
+7,7,0.9987973,Silt,Silt,True
+7,7,0.99734074,Silt,Silt,True
+7,7,0.99930525,Silt,Silt,True
+7,7,0.99973327,Silt,Silt,True
+7,7,0.99999845,Silt,Silt,True
+7,7,0.99997413,Silt,Silt,True
+7,7,0.9999609,Silt,Silt,True
+7,7,0.99999964,Silt,Silt,True
+7,7,0.99999964,Silt,Silt,True
+7,7,0.99998474,Silt,Silt,True
+7,7,0.9999385,Silt,Silt,True
+7,7,0.99998176,Silt,Silt,True
+7,7,0.9999987,Silt,Silt,True
+7,7,0.9922719,Silt,Silt,True
+7,7,0.9995185,Silt,Silt,True
+7,7,0.99975663,Silt,Silt,True
+7,7,0.999949,Silt,Silt,True
+7,7,0.99998987,Silt,Silt,True
+7,7,0.999276,Silt,Silt,True
+7,7,0.999519,Silt,Silt,True
+7,7,0.9981742,Silt,Silt,True
+7,7,0.9997737,Silt,Silt,True
+7,7,0.9927515,Silt,Silt,True
+7,7,0.9995252,Silt,Silt,True
+7,7,0.99607676,Silt,Silt,True
+7,7,0.9988519,Silt,Silt,True
+7,7,0.9995091,Silt,Silt,True
+7,7,0.9961116,Silt,Silt,True
+7,7,0.99919766,Silt,Silt,True
+7,7,0.98733157,Silt,Silt,True
+7,7,0.9999566,Silt,Silt,True
+7,7,0.9995685,Silt,Silt,True
+7,7,0.99942756,Silt,Silt,True
+7,7,0.9991229,Silt,Silt,True
+7,7,0.99965596,Silt,Silt,True
+7,7,0.9993062,Silt,Silt,True
+7,7,0.99951744,Silt,Silt,True
+7,7,0.9991604,Silt,Silt,True
+7,7,0.99963176,Silt,Silt,True
+7,7,0.98463285,Silt,Silt,True
+7,7,0.9999882,Silt,Silt,True
+7,7,0.99999774,Silt,Silt,True
+7,7,0.8229859,Silt,Silt,True
+7,7,0.9999981,Silt,Silt,True
+7,7,0.9999032,Silt,Silt,True
+7,7,0.7062259,Silt,Silt,True
+7,2,0.87250996,Silt,Chalky,False
+7,7,0.9999956,Silt,Silt,True
+7,7,0.9961624,Silt,Silt,True
+7,7,0.98999596,Silt,Silt,True
+7,2,0.9844094,Silt,Chalky,False
+7,2,0.7708777,Silt,Chalky,False
+7,7,0.9597618,Silt,Silt,True
+7,7,0.9668356,Silt,Silt,True
+7,7,0.9963356,Silt,Silt,True
+7,7,1.0,Silt,Silt,True
+7,7,0.99980456,Silt,Silt,True
+7,7,0.699957,Silt,Silt,True
+7,7,0.9992105,Silt,Silt,True
+7,7,0.9998658,Silt,Silt,True
+7,7,0.97983986,Silt,Silt,True
+7,7,0.9983839,Silt,Silt,True
+7,7,0.99999607,Silt,Silt,True
+7,7,0.99973446,Silt,Silt,True
+7,7,0.9999795,Silt,Silt,True
+7,7,0.9938061,Silt,Silt,True
+7,7,0.9999894,Silt,Silt,True
+7,7,0.9999827,Silt,Silt,True
+7,7,0.631506,Silt,Silt,True
+7,7,0.9987884,Silt,Silt,True
+7,7,0.9972698,Silt,Silt,True
+7,7,0.9409439,Silt,Silt,True
+7,2,0.7670949,Silt,Chalky,False
+7,2,0.8457542,Silt,Chalky,False
+7,2,0.6509942,Silt,Chalky,False
+7,7,0.94866323,Silt,Silt,True
+7,7,0.993159,Silt,Silt,True
+7,7,0.99674267,Silt,Silt,True
+7,7,0.9921027,Silt,Silt,True
+7,7,0.99413955,Silt,Silt,True
+7,7,0.9926514,Silt,Silt,True
+7,7,0.91614413,Silt,Silt,True
+7,7,0.9999713,Silt,Silt,True
+7,7,0.99492633,Silt,Silt,True
+7,7,0.99986315,Silt,Silt,True
+7,7,0.9937476,Silt,Silt,True
+7,7,0.99947244,Silt,Silt,True
+7,7,0.9999201,Silt,Silt,True
+7,7,0.9999999,Silt,Silt,True
+7,7,0.9999994,Silt,Silt,True
+7,7,0.99999,Silt,Silt,True
+7,7,0.9999894,Silt,Silt,True
+7,7,0.99789584,Silt,Silt,True
+7,7,0.9998685,Silt,Silt,True
+7,7,0.9998635,Silt,Silt,True
+7,7,0.9997844,Silt,Silt,True
+7,7,0.99988854,Silt,Silt,True
+7,7,0.99996805,Silt,Silt,True
+7,7,0.9996358,Silt,Silt,True
+7,7,0.99991333,Silt,Silt,True
+7,7,0.99997365,Silt,Silt,True
+7,7,0.9996947,Silt,Silt,True
+7,7,0.99990666,Silt,Silt,True
+7,7,0.99947745,Silt,Silt,True
+7,7,0.99782157,Silt,Silt,True
+7,7,0.99974054,Silt,Silt,True
+7,7,0.99967813,Silt,Silt,True
+7,7,0.9999188,Silt,Silt,True
+7,7,0.9926428,Silt,Silt,True
+7,7,0.9998109,Silt,Silt,True
+7,7,0.9943573,Silt,Silt,True
+7,7,0.9907754,Silt,Silt,True
+7,7,0.9999465,Silt,Silt,True
+7,7,0.99974793,Silt,Silt,True
+7,7,0.9995739,Silt,Silt,True
+7,7,0.9999887,Silt,Silt,True
+7,7,0.994755,Silt,Silt,True
+7,7,0.9983038,Silt,Silt,True
+7,2,0.73035073,Silt,Chalky,False

@@ -1,0 +1,158 @@
+{% extends "base.html" %}
+
+{% block title %}Klasifikasi Tanah | TerraScope{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+  <div class="container">
+    <h1>Studio Klasifikasi Tanah</h1>
+    <p>
+      Unggah foto permukaan tanah, ambil langsung lewat kamera, atau pilih salah satu spesimen bawaan dari dataset.
+      Anda dapat menjalankan MobileNetV2, Custom CNN, atau membandingkan keduanya beserta peta panas Grad-CAM.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container studio-grid">
+    <form class="panel" id="classification-form" novalidate>
+      <h2>Input Citra &amp; Pengaturan Model</h2>
+      <p class="section-lead" style="font-size: 0.94rem;">
+        Citra otomatis dikoreksi orientasi EXIF, diubah menjadi RGB, lalu di-resize ke 224 x 224 piksel sesuai konfigurasi pelatihan.
+      </p>
+
+      <div class="control-group">
+        <label class="control-label" for="image-input">Foto Permukaan Tanah</label>
+        <div class="dropzone" id="dropzone">
+          <input
+            type="file"
+            id="image-input"
+            name="image"
+            accept="image/png,image/jpeg,image/webp,image/bmp"
+            aria-describedby="dropzone-help"
+          >
+          <img
+            id="preview-image"
+            class="dropzone-preview is-hidden"
+            src=""
+            alt="Pratinjau citra tanah yang dipilih"
+            width="280"
+            height="210"
+          >
+          <div id="dropzone-placeholder">
+            <p class="dropzone-title">Tarik foto ke sini atau klik untuk memilih berkas</p>
+            <p class="dropzone-hint" id="dropzone-help">Format PNG, JPG, JPEG, WEBP, atau BMP. Maksimum 10 MB.</p>
+          </div>
+        </div>
+        <div class="btn-row mt-2" style="gap: 0.6rem;">
+          <button type="button" class="btn btn-secondary btn-sm" id="open-camera-btn" aria-expanded="false" aria-controls="camera-panel">
+            Gunakan Kamera
+          </button>
+          <input
+            type="file"
+            id="camera-fallback-input"
+            accept="image/*"
+            capture="environment"
+            class="sr-only"
+            aria-label="Ambil foto langsung dari kamera perangkat"
+          >
+        </div>
+
+        <div class="camera-panel is-hidden mt-2" id="camera-panel" aria-label="Panel pengambilan foto kamera">
+          <div class="camera-stage">
+            <video id="camera-video" width="480" height="360" autoplay playsinline muted></video>
+          </div>
+          <p id="camera-status" class="camera-status" role="status" aria-live="polite"></p>
+          <div class="btn-row mt-2" style="gap: 0.55rem;">
+            <button type="button" class="btn btn-accent btn-sm" id="capture-photo-btn">Ambil Foto</button>
+            <button type="button" class="btn btn-sand btn-sm" id="switch-camera-btn">Ganti Kamera</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="close-camera-btn">Tutup Kamera</button>
+          </div>
+        </div>
+
+        <p id="selected-source-name" class="mt-1" style="font-size: 0.86rem; color: var(--ink-muted);" aria-live="polite"></p>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Atau Uji Cepat Spesimen Dataset</span>
+        <div class="sample-grid" id="sample-grid">
+          {% for soil in soils %}
+          <button
+            type="button"
+            class="sample-btn"
+            data-sample-slug="{{ soil.slug }}"
+            data-sample-image="{{ soil.image }}"
+            data-sample-label="{{ soil.display_name }} ({{ soil.class_name }})"
+          >
+            <img src="{{ soil.image }}" alt="" width="120" height="90" loading="lazy">
+            <span>{{ soil.class_name.replace(' soil', '') }}</span>
+          </button>
+          {% endfor %}
+        </div>
+      </div>
+
+      <fieldset class="control-group" style="border: 0; padding: 0; margin-inline: 0;">
+        <legend class="control-label">Pilihan Model Inferensi</legend>
+        <div class="segmented">
+          <div class="segmented-option">
+            <input type="radio" id="model-mobilenet" name="model" value="mobilenetv2" checked>
+            <label for="model-mobilenet">MobileNetV2 (Utama)</label>
+          </div>
+          <div class="segmented-option">
+            <input type="radio" id="model-cnn" name="model" value="custom_cnn">
+            <label for="model-cnn">Custom CNN</label>
+          </div>
+          <div class="segmented-option">
+            <input type="radio" id="model-both" name="model" value="both">
+            <label for="model-both">Bandingkan Keduanya</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="control-group">
+        <label class="checkbox-row" for="gradcam-toggle">
+          <input type="checkbox" id="gradcam-toggle" name="include_gradcam" checked>
+          <span>Sertakan peta fokus Grad-CAM untuk menjelaskan area prediksi</span>
+        </label>
+        <label class="checkbox-row" for="soil-check-toggle">
+          <input type="checkbox" id="soil-check-toggle" name="validate_soil" checked>
+          <span>Aktifkan validasi citra tanah (tolak gambar non-tanah)</span>
+        </label>
+      </div>
+
+      <div class="btn-row mt-3">
+        <button type="submit" class="btn btn-accent" id="submit-btn">Analisis Citra Tanah</button>
+        <button type="button" class="btn btn-sand" id="reset-btn">Atur Ulang</button>
+      </div>
+    </form>
+
+    <div class="panel" id="result-panel" aria-live="polite">
+      <div class="state-box" id="state-empty">
+        <h3>Menunggu Citra Tanah</h3>
+        <p>
+          Pilih foto dari perangkat Anda atau klik salah satu spesimen di sebelah kiri,
+          lalu tekan tombol <strong>Analisis Citra Tanah</strong> untuk melihat hasil prediksi,
+          distribusi probabilitas 8 kelas, dan peta Grad-CAM.
+        </p>
+      </div>
+
+      <div class="state-box is-hidden" id="state-loading" role="status">
+        <div class="spinner" aria-hidden="true"></div>
+        <h3>Menjalankan Inferensi Model</h3>
+        <p id="loading-text">Memproses citra dan menghitung probabilitas kelas serta Grad-CAM...</p>
+      </div>
+
+      <div class="state-box state-error is-hidden" id="state-error" role="alert">
+        <h3>Analisis Tidak Dapat Diselesaikan</h3>
+        <p id="error-message">Terjadi kesalahan saat memproses citra.</p>
+      </div>
+
+      <div id="state-result" class="is-hidden"></div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/classification.js') }}" defer></script>
+{% endblock %}

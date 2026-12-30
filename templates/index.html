@@ -1,0 +1,233 @@
+{% extends "base.html" %}
+
+{% block title %}TerraScope | Identifikasi Jenis Tanah Berbasis Citra Digital{% endblock %}
+
+{% block content %}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-contours" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-title">Kenali karakter delapan jenis tanah dari satu foto permukaan.</h1>
+      <p class="hero-desc">
+        TerraScope membandingkan arsitektur Custom CNN dan MobileNetV2 hasil pelatihan pada dataset
+        Soil Data V3, dilengkapi peta fokus Grad-CAM serta panduan agronomi praktis untuk setiap kelas.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="{{ url_for('classification') }}">Mulai Klasifikasi Tanah</a>
+        <a class="btn btn-secondary" href="{{ url_for('comparison') }}">Bandingkan Model</a>
+      </div>
+      <p class="hero-footnote">
+        Model utama saat ini adalah <strong>MobileNetV2</strong> dengan akurasi uji
+        <span class="mono">{{ "%.2f"|format(data.mobilenet.test_accuracy * 100) }}%</span>
+        dan macro F1-score
+        <span class="mono">{{ "%.2f"|format(data.mobilenet.f1_macro * 100) }}%</span>
+        pada 1.462 citra uji independen.
+      </p>
+    </div>
+
+    <div class="specimen-plate" aria-label="Pratinjau spesimen dataset tanah">
+      <div class="specimen-frame">
+        <img
+          id="hero-specimen-img"
+          src="{{ featured_soil.image }}"
+          alt="Contoh foto {{ featured_soil.display_name }} dari dataset Soil Data V3"
+          width="480"
+          height="360"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="specimen-caption">
+        <div>
+          <p class="specimen-title" id="hero-specimen-title">{{ featured_soil.display_name }}</p>
+          <p class="specimen-sub" id="hero-specimen-sub">
+            Kelas dataset: {{ featured_soil.class_name }} | pH {{ featured_soil.ph_range }}
+          </p>
+        </div>
+        <div class="specimen-f1">
+          <strong id="hero-specimen-f1">{{ "%.2f"|format(featured_soil.f1_mobilenet) }}%</strong>
+          <span>F1 MobileNetV2</span>
+        </div>
+      </div>
+      <div class="specimen-switcher" role="group" aria-label="Pilih spesimen tanah untuk pratinjau">
+        {% for soil in soils %}
+        <button
+          type="button"
+          class="specimen-chip{% if loop.first %} is-active{% endif %}"
+          data-specimen-btn
+          data-image="{{ soil.image }}"
+          data-title="{{ soil.display_name }}"
+          data-sub="Kelas dataset: {{ soil.class_name }} | pH {{ soil.ph_range }}"
+          data-f1="{{ "%.2f"|format(soil.f1_mobilenet) }}%"
+          aria-pressed="{% if loop.first %}true{% else %}false{% endif %}"
+        >{{ soil.class_name.replace(' soil', '') }}</button>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-compact section-forest on-forest" aria-label="Ringkasan hasil eksperimen nyata">
+  <div class="container">
+    <div class="metrics-ledger">
+      <div class="ledger-item">
+        <div class="ledger-value">{{ "%.2f"|format(data.mobilenet.test_accuracy * 100) }}%</div>
+        <div class="ledger-label">Testing Accuracy MobileNetV2</div>
+        <div class="ledger-note">Macro F1 {{ "%.2f"|format(data.mobilenet.f1_macro * 100) }}% (epoch terbaik {{ data.mobilenet.best_epoch }})</div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-value">{{ "%.2f"|format(data.cnn.test_accuracy * 100) }}%</div>
+        <div class="ledger-label">Testing Accuracy Custom CNN</div>
+        <div class="ledger-note">Macro F1 {{ "%.2f"|format(data.cnn.f1_macro * 100) }}% (epoch terbaik {{ data.cnn.best_epoch }})</div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-value">+{{ "%.2f"|format(data.accuracy_gap) }}</div>
+        <div class="ledger-label">Selisih Poin Persentase</div>
+        <div class="ledger-note">Keunggulan akurasi uji MobileNetV2 dibanding Custom CNN</div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-value">{{ "{:,}".format(data.dataset.final_total_images).replace(",", ".") }}</div>
+        <div class="ledger-label">Total Citra Akhir Dataset</div>
+        <div class="ledger-note">{{ data.dataset.num_classes }} kelas seimbang setelah hapus {{ data.dataset.duplicate_images_removed }} duplikat</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-sand" aria-labelledby="workflow-heading">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <p class="kicker-line">Alur Kerja Eksperimen</p>
+      <h2 id="workflow-heading">Dari pembersihan citra hingga inferensi yang dapat dijelaskan</h2>
+      <p class="section-lead">
+        Setiap angka di situs ini diambil langsung dari hasil pelatihan dan evaluasi notebook TerraScope
+        pada pembagian data latih, validasi, dan uji yang sama.
+      </p>
+    </div>
+
+    <ol class="workflow-list" data-reveal>
+      <li class="workflow-row">
+        <span class="workflow-num">01</span>
+        <h3>Kurasi &amp; Deduplikasi</h3>
+        <p>
+          Dari {{ "{:,}".format(data.dataset.original_total_images).replace(",", ".") }} citra awal Soil Data V3,
+          sebanyak {{ data.dataset.duplicate_images_removed }} citra duplikat dihapus menggunakan hash SHA-256
+          sehingga menyisakan {{ "{:,}".format(data.dataset.clean_total_images).replace(",", ".") }} citra bersih tanpa korup.
+        </p>
+      </li>
+      <li class="workflow-row">
+        <span class="workflow-num">02</span>
+        <h3>Penyeimbangan Kelas</h3>
+        <p>
+          Data latih diseimbangkan melalui augmentasi offline menjadi {{ data.dataset.target_per_class }} citra per kelas
+          ({{ "{:,}".format(data.dataset.final_training_images).replace(",", ".") }} citra latih),
+          dengan {{ data.dataset.validation_images }} citra validasi dan {{ "{:,}".format(data.dataset.testing_images).replace(",", ".") }} citra uji murni.
+        </p>
+      </li>
+      <li class="workflow-row">
+        <span class="workflow-num">03</span>
+        <h3>Pelatihan Dua Arsitektur</h3>
+        <p>
+          Custom CNN (423.304 parameter, 1,63 MB) dilatih dari nol, sedangkan MobileNetV2 (2.234.120 parameter, 8,76 MB)
+          menggunakan transfer learning dua tahap: Feature Extraction lalu Fine-Tuning dengan optimizer AdamW.
+        </p>
+      </li>
+      <li class="workflow-row">
+        <span class="workflow-num">04</span>
+        <h3>Interpretasi Grad-CAM</h3>
+        <p>
+          Aktivasi lapisan konvolusi terakhir diubah menjadi peta panas (heatmap) untuk menunjukkan tekstur
+          dan warna permukaan tanah yang paling memengaruhi keputusan prediksi kedua model.
+        </p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="spotlight-heading">
+  <div class="container spotlight-grid">
+    <figure class="figure-plate" data-reveal>
+      <img
+        src="/results-media/gradcam/gradcam_comparison.png"
+        alt="Perbandingan peta fokus Grad-CAM antara Custom CNN dan MobileNetV2 pada sampel tanah"
+        width="840"
+        height="320"
+        loading="lazy"
+      >
+      <figcaption>
+        Keluaran asli eksperimen: perbandingan overlay Grad-CAM Custom CNN dan MobileNetV2 pada satu sampel uji.
+      </figcaption>
+    </figure>
+
+    <div data-reveal>
+      <p class="kicker-line">Perbandingan Kinerja</p>
+      <h2 id="spotlight-heading">Akurasi vs efisiensi komputasi</h2>
+      <p class="section-lead">
+        MobileNetV2 unggul jauh pada kualitas klasifikasi, sementara Custom CNN lebih ringan dan cepat
+        dalam pengujian batch. Kedua model tetap tersedia untuk diuji langsung.
+      </p>
+      <ul class="delta-list">
+        <li>
+          <span>Ukuran berkas MobileNetV2</span>
+          <strong>{{ "%.2f"|format(data.mobilenet.model_size_mb) }} MB</strong>
+        </li>
+        <li>
+          <span>Ukuran berkas Custom CNN</span>
+          <strong>{{ "%.2f"|format(data.cnn.model_size_mb) }} MB</strong>
+        </li>
+        <li>
+          <span>Inferensi batch MobileNetV2</span>
+          <strong>{{ "%.2f"|format(data.mobilenet.inference_time_ms) }} ms</strong>
+        </li>
+        <li>
+          <span>Inferensi batch Custom CNN</span>
+          <strong>{{ "%.2f"|format(data.cnn.inference_time_ms) }} ms</strong>
+        </li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-accent" href="{{ url_for('dashboard') }}">Buka Dashboard Streamlit</a>
+        <a class="btn btn-secondary" href="{{ url_for('comparison') }}">Lihat Evaluasi Lengkap</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-sand" aria-labelledby="atlas-heading">
+  <div class="container">
+    <div class="section-header-split" data-reveal>
+      <div>
+        <p class="kicker-line">Katalog Kelas</p>
+        <h2 id="atlas-heading">Delapan jenis tanah yang dikenali</h2>
+      </div>
+      <a class="btn btn-secondary btn-sm" href="{{ url_for('encyclopedia') }}">Buka Ensiklopedia Lengkap</a>
+    </div>
+
+    <div class="soil-strip" data-reveal>
+      {% for soil in soils %}
+      <article class="soil-card">
+        <div class="soil-card-media">
+          <img
+            src="{{ soil.image }}"
+            alt="Foto tekstur {{ soil.display_name }}"
+            width="320"
+            height="240"
+            loading="lazy"
+          >
+        </div>
+        <div class="soil-card-body">
+          <div class="soil-card-head">
+            <span class="soil-swatch" style="background-color: {{ soil.earth_tone }};" aria-hidden="true"></span>
+            <h3>{{ soil.display_name }}</h3>
+          </div>
+          <p class="soil-class-label">{{ soil.class_name }} | {{ soil.sample_total }} citra</p>
+          <div class="soil-meta-row">
+            <span class="meta-tag">pH {{ soil.ph_range }}</span>
+            <span class="meta-tag meta-tag-forest">F1 {{ "%.1f"|format(soil.f1_mobilenet) }}%</span>
+          </div>
+          <a class="btn btn-sand btn-sm" href="{{ url_for('classification', sample=soil.slug) }}">Uji Sampel Ini</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

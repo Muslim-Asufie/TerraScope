@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}Ensiklopedia Jenis Tanah | TerraScope{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+  <div class="container">
+    <h1>Ensiklopedia Delapan Jenis Tanah</h1>
+    <p>
+      Panduan referensi agronomis yang terhubung dengan delapan kelas dataset Soil Data V3:
+      karakteristik tekstur, kisaran pH, tingkat kesuburan, rekomendasi tanaman, dan langkah pengelolaan lahan.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <form class="filter-bar" id="soil-filter-form" onsubmit="return false;">
+      <div class="field">
+        <label for="filter-search">Cari nama tanah, ciri, atau tanaman</label>
+        <input type="search" id="filter-search" placeholder="Contoh: padi, kapur, aluvial, tinggi">
+      </div>
+      <div class="field">
+        <label for="filter-fertility">Tingkat Kesuburan</label>
+        <select id="filter-fertility">
+          <option value="">Semua tingkat</option>
+          <option value="Tinggi">Tinggi</option>
+          <option value="Sedang">Sedang</option>
+          <option value="Rendah">Rendah</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="filter-drainage">Tingkat Drainase</label>
+        <select id="filter-drainage">
+          <option value="">Semua tingkat</option>
+          <option value="Tinggi">Tinggi</option>
+          <option value="Sedang">Sedang</option>
+          <option value="Rendah">Rendah</option>
+        </select>
+      </div>
+      <button type="button" class="btn btn-sand" id="filter-reset">Reset Filter</button>
+    </form>
+
+    <div class="state-box is-hidden" id="encyclopedia-empty">
+      <h3>Tidak ada jenis tanah yang cocok</h3>
+      <p>Ubah kata kunci pencarian atau tekan <strong>Reset Filter</strong> untuk menampilkan kedelapan kelas.</p>
+    </div>
+
+    <div class="soil-grid" id="encyclopedia-grid">
+      {% for soil in soils %}
+      <article
+        class="soil-card"
+        data-soil-card
+        data-fertility="{{ soil.fertility }}"
+        data-drainage="{{ soil.drainage }}"
+        data-search="{{ (soil.display_name ~ ' ' ~ soil.class_name ~ ' ' ~ soil.summary ~ ' ' ~ soil.suitable_crops|join(' '))|lower }}"
+      >
+        <div class="soil-card-media">
+          <img
+            src="{{ soil.image }}"
+            alt="Foto permukaan {{ soil.display_name }}"
+            width="360"
+            height="270"
+            loading="lazy"
+          >
+        </div>
+        <div class="soil-card-body">
+          <div class="soil-card-head">
+            <span class="soil-swatch" style="background-color: {{ soil.earth_tone }};" aria-hidden="true"></span>
+            <h3>{{ soil.display_name }}</h3>
+          </div>
+          <p class="soil-class-label">Label dataset: {{ soil.class_name }}</p>
+          <p class="soil-card-summary">{{ soil.summary }}</p>
+          <div class="soil-meta-row">
+            <span class="meta-tag">Subur: {{ soil.fertility }}</span>
+            <span class="meta-tag">Drainase: {{ soil.drainage }}</span>
+            <span class="meta-tag meta-tag-forest">pH {{ soil.ph_range }}</span>
+          </div>
+          <div class="btn-row" style="gap: 0.5rem;">
+            <button
+              type="button"
+              class="btn btn-primary btn-sm"
+              data-soil-detail='{{ soil|tojson|forceescape }}'
+            >Lihat Detail</button>
+            <a class="btn btn-sand btn-sm" href="{{ url_for('classification', sample=soil.slug) }}">Uji Foto</a>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="soil-modal" role="dialog" aria-modal="true" aria-labelledby="soil-modal-title" hidden>
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <div>
+        <h2 id="soil-modal-title" style="margin-bottom: 0.2rem;">Detail Tanah</h2>
+        <p id="soil-modal-class" class="mono" style="margin: 0; font-size: 0.85rem; color: var(--ink-muted);"></p>
+      </div>
+      <button type="button" class="modal-close" id="soil-modal-close" aria-label="Tutup detail tanah">Tutup</button>
+    </div>
+    <div id="soil-modal-body"></div>
+  </div>
+</div>
+{% endblock %}

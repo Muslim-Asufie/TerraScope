@@ -1,0 +1,18 @@
+{
+    "model": "Custom CNN",
+    "train_accuracy": 0.7678571428571429,
+    "val_accuracy": 0.7799295774647887,
+    "test_accuracy": 0.7777017783857729,
+    "train_loss": 0.6045856616146847,
+    "val_loss": 0.5772375137033597,
+    "test_loss": 0.6304850796321675,
+    "precision_macro": 0.7718621395615684,
+    "recall_macro": 0.767985493858672,
+    "f1_macro": 0.7619950206794848,
+    "training_time_seconds": 1755.64013553,
+    "inference_time_ms": 0.8173961874153315,
+    "total_parameters": 423304,
+    "model_size_mb": 1.629225730895996,
+    "best_epoch": 29,
+    "epochs_completed": 30
+}

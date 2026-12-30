@@ -1,0 +1,268 @@
+{% extends "base.html" %}
+
+{% block title %}Perbandingan Model | TerraScope{% endblock %}
+
+{% block extra_head %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
+{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+  <div class="container">
+    <h1>Perbandingan Custom CNN &amp; MobileNetV2</h1>
+    <p>
+      Evaluasi menyeluruh kedua model pada pembagian dataset Soil Data V3 yang identik:
+      {{ "{:,}".format(data.dataset.final_training_images).replace(",", ".") }} citra latih,
+      {{ data.dataset.validation_images }} citra validasi, dan
+      {{ "{:,}".format(data.dataset.testing_images).replace(",", ".") }} citra uji murni.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="verdict-band on-forest">
+      <div>
+        <p class="kicker-line">Model Utama Terpilih</p>
+        <h2>MobileNetV2 (Fine-Tuning)</h2>
+        <p>
+          Dipilih berdasarkan <em>validation loss</em> terendah
+          (<span class="mono">{{ "%.4f"|format(data.mobilenet.val_loss) }}</span> dibanding
+          <span class="mono">{{ "%.4f"|format(data.cnn.val_loss) }}</span> pada Custom CNN).
+          Transfer learning memungkinkan ekstraksi tekstur butir tanah jauh lebih tajam dengan jumlah epoch lebih sedikit.
+        </p>
+      </div>
+      <div class="verdict-stats">
+        <div class="verdict-stat">
+          <strong>{{ "%.2f"|format(data.mobilenet.test_accuracy * 100) }}%</strong>
+          <span>Testing Accuracy</span>
+        </div>
+        <div class="verdict-stat">
+          <strong>{{ "%.2f"|format(data.mobilenet.f1_macro * 100) }}%</strong>
+          <span>Macro F1-Score</span>
+        </div>
+        <div class="verdict-stat">
+          <strong>+{{ "%.2f"|format(data.accuracy_gap) }}</strong>
+          <span>Unggul Accuracy (pp)</span>
+        </div>
+        <div class="verdict-stat">
+          <strong>+{{ "%.2f"|format(data.f1_gap) }}</strong>
+          <span>Unggul F1 (pp)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-header-split">
+      <div>
+        <h2>Kurva Pelatihan &amp; Validasi</h2>
+        <p class="section-lead">Gunakan tombol model di kanan untuk meninjau pergerakan akurasi dan loss per epoch.</p>
+      </div>
+      <div class="tabs-bar" role="tablist" aria-label="Pilih kurva model">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" data-curve-tab="mobilenet">MobileNetV2</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-curve-tab="cnn">Custom CNN</button>
+      </div>
+    </div>
+
+    <div class="chart-grid" id="curves-container">
+      <div class="panel">
+        <h3>Akurasi Latih vs Validasi (%)</h3>
+        <div class="chart-box">
+          <canvas id="acc-chart" aria-label="Grafik akurasi latih dan validasi per epoch" role="img"></canvas>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Loss Latih vs Validasi</h3>
+        <div class="chart-box">
+          <canvas id="loss-chart" aria-label="Grafik loss latih dan validasi per epoch" role="img"></canvas>
+        </div>
+      </div>
+    </div>
+    <p id="chart-fallback-note" class="is-hidden mb-3" style="color: var(--accent); font-weight: 600;">
+      Grafik interaktif Chart.js tidak dapat dimuat saat offline. Anda tetap dapat melihat seluruh angka pada tabel evaluasi dan galeri gambar eksperimen di bawah.
+    </p>
+
+    <div class="panel mb-3">
+      <h3>Perbandingan F1-Score per Kelas Tanah (%)</h3>
+      <p class="section-lead" style="font-size: 0.92rem; margin-bottom: 1rem;">
+        Kelas dengan lonjakan terbesar adalah <strong>Sand</strong> dan <strong>Mary</strong>,
+        yang sebelumnya sering tertukar pada Custom CNN.
+      </p>
+      <div class="chart-box chart-box-tall">
+        <canvas id="f1-chart" aria-label="Grafik perbandingan F1-Score per kelas antara MobileNetV2 dan Custom CNN" role="img"></canvas>
+      </div>
+    </div>
+
+    <h2 class="mt-4">Ringkasan Efisiensi &amp; Generalisasi</h2>
+    <div class="table-scroll mb-3">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th class="num">Test Acc</th>
+            <th class="num">Precision</th>
+            <th class="num">Recall</th>
+            <th class="num">Macro F1</th>
+            <th class="num">Val Loss</th>
+            <th class="num">Train (mnt)</th>
+            <th class="num">Infer (ms)</th>
+            <th class="num">Parameter</th>
+            <th class="num">Ukuran (MB)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>MobileNetV2</strong></td>
+            <td class="num">{{ "%.2f"|format(data.mobilenet.test_accuracy * 100) }}%</td>
+            <td class="num">{{ "%.2f"|format(data.mobilenet.precision_macro * 100) }}%</td>
+            <td class="num">{{ "%.2f"|format(data.mobilenet.recall_macro * 100) }}%</td>
+            <td class="num">{{ "%.2f"|format(data.mobilenet.f1_macro * 100) }}%</td>
+            <td class="num">{{ "%.4f"|format(data.mobilenet.val_loss) }}</td>
+            <td class="num">{{ "%.2f"|format(data.mobilenet.training_time_seconds / 60) }}</td>
+            <td class="num">{{ "%.2f"|format(data.mobilenet.inference_time_ms) }}</td>
+            <td class="num">{{ "{:,}".format(data.mobilenet.total_parameters).replace(",", ".") }}</td>
+            <td class="num">{{ "%.2f"|format(data.mobilenet.model_size_mb) }}</td>
+          </tr>
+          <tr>
+            <td><strong>Custom CNN</strong></td>
+            <td class="num">{{ "%.2f"|format(data.cnn.test_accuracy * 100) }}%</td>
+            <td class="num">{{ "%.2f"|format(data.cnn.precision_macro * 100) }}%</td>
+            <td class="num">{{ "%.2f"|format(data.cnn.recall_macro * 100) }}%</td>
+            <td class="num">{{ "%.2f"|format(data.cnn.f1_macro * 100) }}%</td>
+            <td class="num">{{ "%.4f"|format(data.cnn.val_loss) }}</td>
+            <td class="num">{{ "%.2f"|format(data.cnn.training_time_seconds / 60) }}</td>
+            <td class="num">{{ "%.2f"|format(data.cnn.inference_time_ms) }}</td>
+            <td class="num">{{ "{:,}".format(data.cnn.total_parameters).replace(",", ".") }}</td>
+            <td class="num">{{ "%.2f"|format(data.cnn.model_size_mb) }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-scroll mb-3">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Analisis Overfitting (Model)</th>
+            <th class="num">Training Accuracy</th>
+            <th class="num">Validation Accuracy</th>
+            <th class="num">Generalization Gap</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in data.overfitting %}
+          <tr>
+            <td><strong>{{ row.model }}</strong></td>
+            <td class="num">{{ "%.2f"|format(row.train_acc) }}%</td>
+            <td class="num">{{ "%.2f"|format(row.val_acc) }}%</td>
+            <td class="num">{{ "%+.2f"|format(row.gap) }} pp</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section-header-split mt-4">
+      <div>
+        <h2>Confusion Matrix Data Uji</h2>
+        <p class="section-lead">Baris menunjukkan label asli, kolom menunjukkan label hasil prediksi.</p>
+      </div>
+      <div class="tabs-bar" role="tablist" aria-label="Pilih confusion matrix model">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" data-cm-tab="mobilenet">MobileNetV2</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cm-tab="cnn">Custom CNN</button>
+      </div>
+    </div>
+
+    <div id="cm-mobilenet" class="table-scroll mb-3">
+      <table class="cm-table">
+        <thead>
+          <tr>
+            <th class="row-label">Aktual \ Prediksi</th>
+            {% for label in data.mobilenet_confusion.labels %}
+            <th>{{ label.replace(' soil', '') }}</th>
+            {% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in data.mobilenet_confusion.rows %}
+          <tr>
+            <th class="row-label">{{ row.label }}</th>
+            {% for cell in row.cells %}
+            {% if cell.is_diag %}
+            <td class="cm-cell" style="background: rgba(27, 59, 43, {{ '%.2f'|format(0.22 + cell.ratio * 0.72) }}); color: {{ '#FAF7F0' if cell.ratio >= 0.45 else '#1E2A22' }};">{{ cell.value }}</td>
+            {% elif cell.value > 0 %}
+            <td class="cm-cell" style="background: rgba(138, 75, 30, {{ '%.2f'|format(0.08 + cell.ratio * 0.55) }}); color: {{ '#FAF7F0' if cell.ratio >= 0.4 else '#1E2A22' }};">{{ cell.value }}</td>
+            {% else %}
+            <td class="cm-cell" style="color: #6B756D;">0</td>
+            {% endif %}
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div id="cm-cnn" class="table-scroll mb-3 is-hidden">
+      <table class="cm-table">
+        <thead>
+          <tr>
+            <th class="row-label">Aktual \ Prediksi</th>
+            {% for label in data.cnn_confusion.labels %}
+            <th>{{ label.replace(' soil', '') }}</th>
+            {% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in data.cnn_confusion.rows %}
+          <tr>
+            <th class="row-label">{{ row.label }}</th>
+            {% for cell in row.cells %}
+            {% if cell.is_diag %}
+            <td class="cm-cell" style="background: rgba(27, 59, 43, {{ '%.2f'|format(0.22 + cell.ratio * 0.72) }}); color: {{ '#FAF7F0' if cell.ratio >= 0.45 else '#1E2A22' }};">{{ cell.value }}</td>
+            {% elif cell.value > 0 %}
+            <td class="cm-cell" style="background: rgba(138, 75, 30, {{ '%.2f'|format(0.08 + cell.ratio * 0.55) }}); color: {{ '#FAF7F0' if cell.ratio >= 0.4 else '#1E2A22' }};">{{ cell.value }}</td>
+            {% else %}
+            <td class="cm-cell" style="color: #6B756D;">0</td>
+            {% endif %}
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="mt-4">Galeri Figur Eksperimen</h2>
+    <p class="section-lead mb-2">Klik gambar untuk memperbesar resolusi penuh. Tekan Escape untuk menutup.</p>
+    <div class="gallery-grid">
+      {% for fig in figures %}
+      <button
+        type="button"
+        class="gallery-btn"
+        data-lightbox-src="{{ fig.src }}"
+        data-lightbox-title="{{ fig.title }}"
+        data-lightbox-caption="{{ fig.caption }}"
+      >
+        <img src="{{ fig.src }}" alt="{{ fig.title }}" width="420" height="260" loading="lazy">
+        <span>{{ fig.title }}</span>
+      </button>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+  <div class="modal-dialog modal-dialog-wide">
+    <div class="modal-header">
+      <div>
+        <h2 id="lightbox-title" style="margin-bottom: 0.25rem; font-size: 1.35rem;">Figur</h2>
+        <p id="lightbox-caption" style="color: var(--ink-muted); font-size: 0.92rem; margin: 0;"></p>
+      </div>
+      <button type="button" class="modal-close" id="lightbox-close" aria-label="Tutup tampilan gambar">Tutup</button>
+    </div>
+    <img id="lightbox-img" src="" alt="" style="width: 100%; border-radius: var(--radius-md); border: 1px solid var(--border);">
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/comparison.js') }}" defer></script>
+{% endblock %}

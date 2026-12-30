@@ -1,0 +1,148 @@
+{% extends "base.html" %}
+
+{% block title %}Tentang Proyek | TerraScope{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+  <div class="container">
+    <h1>Tentang TerraScope</h1>
+    <p>
+      Sistem identifikasi jenis tanah berdasarkan citra digital menggunakan Deep Learning.
+      Dikembangkan untuk tugas UAP Pembelajaran Mesin dengan integrasi penuh Flask dan Streamlit.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container about-split">
+    <div>
+      <h2>Kesimpulan Eksperimen</h2>
+      {% for paragraph in data.conclusion_paragraphs %}
+      <p style="max-width: 65ch;">{{ paragraph }}</p>
+      {% endfor %}
+
+      <h2 class="mt-4">Alur Data Soil Data V3</h2>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Tahap Pemrosesan</th>
+              <th class="num">Jumlah Citra</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Dataset asli (sebelum pembersihan)</td>
+              <td class="num">{{ "{:,}".format(data.dataset.original_total_images).replace(",", ".") }}</td>
+            </tr>
+            <tr>
+              <td>Duplikat yang dihapus (SHA-256)</td>
+              <td class="num">{{ "{:,}".format(data.dataset.duplicate_images_removed).replace(",", ".") }}</td>
+            </tr>
+            <tr>
+              <td>Citra bersih (korup: {{ data.dataset.corrupted_images }})</td>
+              <td class="num">{{ "{:,}".format(data.dataset.clean_total_images).replace(",", ".") }}</td>
+            </tr>
+            <tr>
+              <td>Citra latih sebelum augmentasi</td>
+              <td class="num">{{ "{:,}".format(data.dataset.original_training_images_after_split).replace(",", ".") }}</td>
+            </tr>
+            <tr>
+              <td>Citra augmentasi offline ditambahkan</td>
+              <td class="num">{{ "{:,}".format(data.dataset.augmented_images).replace(",", ".") }}</td>
+            </tr>
+            <tr>
+              <td><strong>Final Training Set (seimbang {{ data.dataset.target_per_class }}/kelas)</strong></td>
+              <td class="num"><strong>{{ "{:,}".format(data.dataset.final_training_images).replace(",", ".") }}</strong></td>
+            </tr>
+            <tr>
+              <td>Validation Set</td>
+              <td class="num">{{ "{:,}".format(data.dataset.validation_images).replace(",", ".") }}</td>
+            </tr>
+            <tr>
+              <td>Testing Set (murni, tanpa augmentasi)</td>
+              <td class="num">{{ "{:,}".format(data.dataset.testing_images).replace(",", ".") }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <aside class="panel panel-sand">
+      <h2>Informasi Teknis</h2>
+      <ul class="delta-list">
+        <li>
+          <span>Penyusun</span>
+          <strong style="font-family: var(--font-body);">Muslim Asufie</strong>
+        </li>
+        <li>
+          <span>Framework ML</span>
+          <strong>PyTorch</strong>
+        </li>
+        <li>
+          <span>Web Inferensi</span>
+          <strong>Flask</strong>
+        </li>
+        <li>
+          <span>Dashboard Analitik</span>
+          <strong>Streamlit + Plotly</strong>
+        </li>
+        <li>
+          <span>Ukuran Input</span>
+          <strong>224 x 224 RGB</strong>
+        </li>
+        <li>
+          <span>Optimizer</span>
+          <strong>AdamW</strong>
+        </li>
+        <li>
+          <span>Seed Reproduksibilitas</span>
+          <strong>{{ data.experiment.training_configuration.seed }}</strong>
+        </li>
+      </ul>
+      <p style="font-size: 0.9rem; color: var(--ink-muted-sand);">
+        Sumber dataset:
+        <a href="{{ data.dataset.dataset_source }}" target="_blank" rel="noopener noreferrer">Soil Data V3 di Kaggle</a>.
+      </p>
+      <div class="btn-row mt-2">
+        <a class="btn btn-primary btn-sm" href="{{ url_for('classification') }}">Uji Model</a>
+        <a class="btn btn-secondary btn-sm" href="{{ url_for('dashboard') }}">Buka Dashboard</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-sand">
+  <div class="container">
+    <h2>Arsitektur Model</h2>
+    <div class="arch-grid mt-2">
+      <div class="panel">
+        <h3>MobileNetV2 (Model Utama)</h3>
+        <p style="color: var(--ink-muted);">
+          Backbone pretrained ImageNet dengan blok inverted residual dan depthwise separable convolution.
+          Bagian classifier diganti dengan <code>Dropout(0.3)</code> dan <code>Linear(1280, 8)</code>,
+          kemudian dilatih dalam dua tahap: Feature Extraction dan Fine-Tuning.
+        </p>
+        <ul class="delta-list">
+          <li><span>Total Parameter</span><strong>{{ "{:,}".format(data.mobilenet.total_parameters).replace(",", ".") }}</strong></li>
+          <li><span>Ukuran File Model</span><strong>{{ "%.2f"|format(data.mobilenet.model_size_mb) }} MB</strong></li>
+          <li><span>Target Grad-CAM</span><strong>features[-1][0]</strong></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Custom CNN (Baseline)</h3>
+        <p style="color: var(--ink-muted);">
+          Jaringan konvolusi empat blok buatan sendiri (32, 64, 128, 256 filter), masing-masing berisi
+          Conv2d 3x3, BatchNorm2d, ReLU, dan MaxPool2d. Diakhiri AdaptiveAvgPool2d serta classifier
+          Linear(256, 128) ke Linear(128, 8) dengan Dropout 0.3.
+        </p>
+        <ul class="delta-list">
+          <li><span>Total Parameter</span><strong>{{ "{:,}".format(data.cnn.total_parameters).replace(",", ".") }}</strong></li>
+          <li><span>Ukuran File Model</span><strong>{{ "%.2f"|format(data.cnn.model_size_mb) }} MB</strong></li>
+          <li><span>Target Grad-CAM</span><strong>features[12]</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

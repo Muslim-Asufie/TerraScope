@@ -1,0 +1,11 @@
+Filename,Actual,CNN Prediction,CNN Confidence,CNN Correct,MobileNetV2 Prediction,MobileNetV2 Confidence,MobileNetV2 Correct
+augmented_41.png,Mary,Mary,0.5719215869903564,True,Mary,0.9761266708374023,True
+augmented_88.png,Red soil,Red soil,0.9974990487098694,True,Red soil,0.9276357293128967,True
+augmented_56.png,Black,Black,0.9658867716789246,True,Black,0.9998235106468201,True
+IMG20220507175033_jpg.rf.192d43bad1bfff771d2cdd2d25ed9a25.jpg,Chalky,Chalky,0.982667863368988,True,Chalky,0.9997641444206238,True
+augmented_24.png,Red soil,Red soil,0.9999386072158813,True,Red soil,0.9999455213546753,True
+augmented_7.png,Chalky,Mary,0.49159467220306396,False,Chalky,0.9999872446060181,True
+augmented_44.png,Alluvial soil,Alluvial soil,0.9995917677879333,True,Alluvial soil,0.9999934434890747,True
+IMG20211207171829_jpg.rf.d69882259cb4daa32dde571fcaba0fb9.jpg,Sand,Sand,0.6295416951179504,True,Sand,0.9892919659614563,True
+Clay_45 (2).jpg,Clay soil,Clay soil,0.9993815422058105,True,Clay soil,0.970238447189331,True
+augmented_37.png,Mary,Mary,0.8096808195114136,True,Mary,0.9998680353164673,True

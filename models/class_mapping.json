@@ -1,0 +1,10 @@
+{
+    "Alluvial soil": 0,
+    "Black": 1,
+    "Chalky": 2,
+    "Clay soil": 3,
+    "Mary": 4,
+    "Red soil": 5,
+    "Sand": 6,
+    "Silt": 7
+}

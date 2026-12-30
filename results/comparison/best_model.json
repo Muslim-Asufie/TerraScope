@@ -1,0 +1,22 @@
+{
+    "best_model": "MobileNetV2",
+    "selection_metric": "validation_loss",
+    "model_file": "mobilenetv2_model.pth",
+    "metrics": {
+        "train_accuracy": 0.9761066398390342,
+        "val_accuracy": 0.9665492957746479,
+        "test_accuracy": 0.9514363885088919,
+        "train_loss": 0.07286319672739063,
+        "val_loss": 0.1051666341512136,
+        "test_loss": 0.18656917105437792,
+        "precision_macro": 0.9507812143658065,
+        "recall_macro": 0.950392268537962,
+        "f1_macro": 0.9501405382207416,
+        "training_time_seconds": 1624.7088526859998,
+        "inference_time_ms": 1.2043450512991203,
+        "total_parameters": 2234120.0,
+        "model_size_mb": 8.75886058807373,
+        "best_epoch": 18.0,
+        "epochs_completed": 23.0
+    }
+}

@@ -1,11 +1,23 @@
 [project]
 name = "TerraScope"
 version = "0.1.0"
-description = "Default template for PDM package"
+description = "Sistem identifikasi jenis tanah berdasarkan citra digital menggunakan Custom CNN, MobileNetV2, Grad-CAM, Flask, dan Streamlit."
 authors = [
     {name = "Muslim Asufie", email = "mmnaasufie@gmail.com"},
 ]
-dependencies = []
+dependencies = [
+    "flask>=3.0.0",
+    "streamlit>=1.38.0",
+    "torch>=2.2.0",
+    "torchvision>=0.17.0",
+    "pillow>=10.0.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "plotly>=5.22.0",
+    "matplotlib>=3.8.0",
+    "requests>=2.31.0",
+    "pytest>=8.0.0",
+]
 requires-python = "==3.12.*"
 readme = "README.md"
 license = "MIT"
