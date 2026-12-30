@@ -41,11 +41,9 @@
 - [Technologies Used](#technologies-used)
 - [Future Improvements](#future-improvements)
 - [References](#references)
-- [Contributors](#contributors)
 - [License](#license)
 - [Acknowledgments](#acknowledgments)
 - [Contact](#contact)
-- [Quick Stats](#quick-stats)
 
 ---
 
@@ -127,7 +125,7 @@ Testing           24.3%  ████████████                   
 
 ![Offline Augmentation Comparison](results/dataset/augmentation_comparison.png)
 
-Raw dataset files are excluded from Git via `.gitignore` (`dataset/`). One representative specimen image per class is bundled inside `static/images/soils/` so users can test inference immediately.
+Raw dataset files are excluded from Git via `.gitignore` (`/dataset/`). One representative specimen image per class is bundled inside `static/images/soils/` so users can test inference immediately.
 
 ---
 
@@ -329,9 +327,7 @@ Grad-CAM overlays verify that predictions focus on soil grain textures and surfa
 
 ### Model Selection
 
-- **Default model:** MobileNetV2 (Fine-Tuning), selected by lowest validation loss (`0.1052`).
-- **Accuracy margin:** `+17.37` percentage points above Custom CNN (`+18.81 pp` on macro F1).
-- **Stored selection metadata:** [`results/comparison/best_model.json`](results/comparison/best_model.json).
+MobileNetV2 (Fine-Tuning) is selected as the default model based on the lowest validation loss (`0.1052`), outperforming Custom CNN by `+17.37 pp` in test accuracy and `+18.81 pp` in macro F1 (metadata stored in [`results/comparison/best_model.json`](results/comparison/best_model.json)).
 
 ---
 
@@ -344,7 +340,7 @@ The standalone Streamlit application (`dashboard/streamlit_app.py`) uses a custo
 - Real experiment metrics ledger, 4-stage pipeline summary, Grad-CAM spotlight, and quick-test links for all 8 soil classes.
 
 ### Klasifikasi (Classification Studio)
-- Choose any of the 8 built-in dataset specimens or upload a PNG, JPG, JPEG, WEBP, or BMP image (max 10 MB).
+- Choose any of the 8 built-in dataset specimens, upload a PNG, JPG, JPEG, WEBP, or BMP image (max 10 MB), or capture a photo directly using the device camera (`st.camera_input`).
 - Run **MobileNetV2 (Utama)**, **Custom CNN**, or **Bandingkan Keduanya** side-by-side.
 - View ranked probabilities (Plotly), multi-tab Grad-CAM views (`Semua`, `Citra Asli`, `Heatmap`, `Overlay`), and agronomic recommendations.
 - **Two-Tier OOD Soil Validator (`src/soil_validator.py`)**: checks MobileNetV2 embedding cosine similarity, energy score, confidence/entropy, HSV non-earth color ratio, and surface texture std with selectable sensitivity (`Longgar`, `Seimbang`, `Ketat`) to reject non-soil images.
@@ -535,6 +531,7 @@ TerraScope/
 ├── pdm.lock                        # Locked dependency versions
 ├── requirements.txt                # Pip dependencies (CPU PyTorch index)
 ├── README.md
+├── .gitattributes                  # Excludes notebooks from GitHub language stats
 └── .gitignore
 ```
 
@@ -560,7 +557,7 @@ TerraScope/
 
 1. Train a dedicated binary `Soil vs Non-Soil` gatekeeper model using real-world negative samples (buildings, hands, grass, indoor surfaces, screenshots) to replace heuristic OOD checks.
 2. Add soil moisture and lighting robustness benchmarks using outdoor mobile photographs.
-3. Support live camera capture and batch CSV export inside the Streamlit app.
+3. Support batch image classification and CSV export inside the Streamlit app.
 4. Benchmark additional compact backbones such as EfficientNet-B0 or ConvNeXt-Tiny.
 5. Add post-training calibration (temperature scaling) for more reliable confidence estimates.
 
@@ -575,19 +572,6 @@ TerraScope/
 - [PyTorch Documentation](https://pytorch.org/docs/stable/index.html)
 - [Streamlit Documentation](https://docs.streamlit.io/)
 - [Flask Documentation](https://flask.palletsprojects.com/)
-
----
-
-## Contributors
-
-### Project Developer
-
-**Muslim Asufie**
-
-- **NIM:** `202510370110124`
-- **Institution:** Universitas Muhammadiyah Malang
-- **Course:** Machine Learning (UAP)
-- **GitHub:** [Muslim-Asufie](https://github.com/Muslim-Asufie)
 
 ---
 
@@ -607,34 +591,10 @@ The source code of TerraScope is released under the MIT License (see `pyproject.
 
 ## Contact
 
+- **Developer:** [Muslim Asufie](https://github.com/Muslim-Asufie) (`202510370110124`)
 - **Repository:** [TerraScope on GitHub](https://github.com/Muslim-Asufie/TerraScope)
 - **Dataset:** [Soil Data V3 on Kaggle](https://www.kaggle.com/datasets/gosegomenwe/soil-data-v3)
 - **Live Demo:** [TerraScope | Atlas Identifikasi Tanah · Streamlit](https://terrascope-ml.streamlit.app/)
 - **Email:** [mmnaasufie@gmail.com](mailto:mmnaasufie@gmail.com)
-
----
-
-## Quick Stats
-
-<div align="center">
-
-| Metric | Value |
-|---|---|
-| Best Test Accuracy | 95.14% (MobileNetV2) |
-| Best Validation Accuracy | 96.65% (MobileNetV2) |
-| Best Macro F1-Score | 95.01% (MobileNetV2) |
-| Models Trained | 2 |
-| Soil Classes | 8 |
-| Original Source Images | 5,251 |
-| Duplicates Removed (SHA-256) | 952 |
-| Final Balanced Dataset | 6,006 |
-| Held-Out Test Images | 1,462 |
-| Fastest Batched Inference | 0.82 ms/image (Custom CNN) |
-| Smallest Model | 1.63 MB (Custom CNN) |
-| OOD Stats File Size | 99.9 KB (`models/soil_ood_stats.json`) |
-
-</div>
-
----
 
 
