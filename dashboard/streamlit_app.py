@@ -180,18 +180,100 @@ def inject_atlas_theme() -> None:
         <style>
         @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
-        /* Hide default Streamlit chrome for a clean standalone web shell */
-        [data-testid="stSidebar"],
-        [data-testid="collapsedControl"],
+        /* Hide default Streamlit chrome while keeping sidebar toggle available on mobile */
         #MainMenu,
         footer,
-        [data-testid="stToolbar"] {{
+        [data-testid="stToolbarActions"],
+        [data-testid="stStatusWidget"],
+        [data-testid="stDecoration"] {{
             display: none !important;
         }}
-        [data-testid="stHeader"] {{
-            height: 0 !important;
-            min-height: 0 !important;
-            background: transparent !important;
+
+        /* Desktop: use polished custom horizontal top nav bar, hide sidebar toggle */
+        @media (min-width: 769px) {{
+            [data-testid="stSidebar"],
+            [data-testid="collapsedControl"],
+            [data-testid="stSidebarCollapsedControl"],
+            [data-testid="stExpandSidebarButton"],
+            [data-testid="stToolbar"] {{
+                display: none !important;
+            }}
+            [data-testid="stHeader"] {{
+                height: 0 !important;
+                min-height: 0 !important;
+                background: transparent !important;
+            }}
+            .atlas-mobile-nav-hint {{
+                display: none !important;
+            }}
+        }}
+
+        /* Mobile: collapsible Botanical Field Atlas sidebar + compact top bar */
+        @media (max-width: 768px) {{
+            [data-testid="stHeader"] {{
+                background-color: {IVORY} !important;
+                border-bottom: 1px solid {BORDER} !important;
+                height: 3.35rem !important;
+                min-height: 3.35rem !important;
+                z-index: 99 !important;
+            }}
+            [data-testid="stToolbar"] {{
+                background: transparent !important;
+                padding: 0.25rem 0.65rem !important;
+            }}
+            [data-testid="collapsedControl"],
+            [data-testid="stSidebarCollapsedControl"],
+            [data-testid="stExpandSidebarButton"] {{
+                display: inline-flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                background-color: {SAND} !important;
+                color: {FOREST} !important;
+                border: 1.5px solid {BORDER_STRONG} !important;
+                border-radius: 8px !important;
+                min-width: 42px !important;
+                min-height: 42px !important;
+                box-shadow: 0 2px 8px rgba(27, 59, 43, 0.08) !important;
+            }}
+            .st-key-atlas_topnav_links {{
+                display: none !important;
+            }}
+            .atlas-mobile-nav-hint {{
+                display: block !important;
+                font-size: 0.78rem;
+                color: {INK_MUTED};
+                margin: 0.15rem 0 0 0;
+            }}
+            .block-container {{
+                padding-top: 3.85rem !important;
+            }}
+        }}
+
+        /* Sidebar styling (Botanical Field Atlas) */
+        [data-testid="stSidebar"] {{
+            background-color: {SAND} !important;
+            border-right: 1px solid {BORDER_STRONG} !important;
+        }}
+        [data-testid="stSidebar"] .stButton > button {{
+            justify-content: flex-start !important;
+            text-align: left !important;
+            background-color: transparent !important;
+            border: 1px solid transparent !important;
+            color: {FOREST} !important;
+            font-weight: 600 !important;
+            padding: 0.55rem 0.9rem !important;
+            border-radius: 8px !important;
+        }}
+        [data-testid="stSidebar"] .stButton > button:hover {{
+            background-color: rgba(250, 247, 240, 0.65) !important;
+            border-color: {BORDER_STRONG} !important;
+        }}
+        [data-testid="stSidebar"] .stButton > button[kind="primary"] {{
+            background-color: {FOREST} !important;
+            color: {IVORY} !important;
+            border-color: {FOREST} !important;
+            border-left: 4px solid {ACCENT} !important;
+            border-bottom: 1px solid {FOREST} !important;
         }}
 
         .stApp {{
@@ -256,12 +338,41 @@ def inject_atlas_theme() -> None:
             color: {IVORY};
         }}
 
-        /* Top brand bar */
+        /* Top navigation bar shell (Desktop) */
+        .st-key-atlas_topnav {{
+            background-color: {IVORY_ELEVATED};
+            border: 1px solid {BORDER};
+            border-radius: 14px;
+            padding: 0.65rem 1rem !important;
+            margin-bottom: 1.35rem;
+            box-shadow: 0 8px 22px rgba(27, 59, 43, 0.06);
+        }}
+        .st-key-atlas_topnav_links .stButton > button {{
+            min-height: 40px;
+            border-radius: 8px;
+            border: 1px solid transparent;
+            background-color: transparent;
+            color: {INK};
+            font-size: 0.89rem;
+            font-weight: 600;
+            padding: 0.35rem 0.5rem;
+        }}
+        .st-key-atlas_topnav_links .stButton > button:hover {{
+            background-color: {SAND_SOFT};
+            border-color: {BORDER};
+            color: {FOREST};
+        }}
+        .st-key-atlas_topnav_links .stButton > button[kind="primary"] {{
+            background-color: {FOREST};
+            color: {IVORY};
+            border-color: {FOREST};
+            border-bottom: 3px solid {ACCENT};
+        }}
         .atlas-brand {{
             display: flex;
             align-items: center;
-            gap: 0.7rem;
-            padding: 0.25rem 0;
+            gap: 0.72rem;
+            padding: 0.1rem 0;
         }}
         .atlas-brand img {{
             width: 38px;
@@ -276,14 +387,12 @@ def inject_atlas_theme() -> None:
             line-height: 1.08;
         }}
         .atlas-brand-sub {{
-            font-size: 0.75rem;
+            font-size: 0.74rem;
             color: {INK_MUTED};
             font-weight: 500;
         }}
         .nav-divider {{
-            border: 0;
-            border-top: 1px solid {BORDER};
-            margin: 0.65rem 0 1.35rem 0;
+            display: none;
         }}
 
         /* Hero with subtle topographic contour lines (R-07 soil survey motif) */
@@ -521,13 +630,16 @@ def inject_atlas_theme() -> None:
             color: {IVORY};
         }}
 
-        /* Soil Cards */
+        /* Soil Cards (uniform height & aligned titles/tags/buttons) */
         .soil-card {{
             background: {IVORY_ELEVATED};
             border: 1px solid {BORDER};
             border-radius: 12px;
             overflow: hidden;
             margin-bottom: 0.6rem;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
         }}
         .soil-card img {{
             width: 100%;
@@ -535,15 +647,20 @@ def inject_atlas_theme() -> None:
             object-fit: cover;
             display: block;
             background: {SAND};
+            flex-shrink: 0;
         }}
         .soil-card-body {{
             padding: 0.9rem 1rem 0.95rem 1rem;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
         }}
         .soil-card-head {{
             display: flex;
-            align-items: center;
+            align-items: flex-start;
             gap: 0.5rem;
-            margin-bottom: 0.2rem;
+            margin-bottom: 0.35rem;
+            min-height: 2.95rem;
         }}
         .soil-swatch {{
             width: 12px;
@@ -551,11 +668,13 @@ def inject_atlas_theme() -> None:
             border-radius: 3px;
             border: 1px solid rgba(30, 42, 34, 0.25);
             flex-shrink: 0;
+            margin-top: 0.28rem;
         }}
         .soil-card-title {{
             font-family: 'Fraunces', Georgia, serif;
-            font-size: 1.06rem;
+            font-size: 1.02rem;
             font-weight: 600;
+            line-height: 1.28;
             color: {FOREST};
             margin: 0;
         }}
@@ -564,16 +683,48 @@ def inject_atlas_theme() -> None:
             font-size: 0.77rem;
             color: {INK_MUTED};
             margin-bottom: 0.55rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
         }}
         .soil-card-summary {{
             font-size: 0.89rem;
             color: {INK_MUTED};
             margin-bottom: 0.65rem;
+            flex: 1;
         }}
         .tag-row {{
             display: flex;
             flex-wrap: wrap;
             gap: 0.35rem;
+            margin-top: auto;
+        }}
+        .soil-card .atlas-tag {{
+            white-space: nowrap;
+            font-size: 0.74rem;
+            padding: 0.16rem 0.44rem;
+        }}
+
+        /* Uniform 4:3 thumbnail tiles for Klasifikasi specimen picker */
+        .picker-thumb-wrap {{
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            border-radius: 8px;
+            border: 2px solid {BORDER};
+            background: {SAND};
+            margin-bottom: 0.4rem;
+            transition: border-color 0.16s ease, box-shadow 0.16s ease;
+        }}
+        .picker-thumb-wrap.is-active {{
+            border-color: {ACCENT};
+            box-shadow: 0 0 0 2px rgba(138, 75, 30, 0.22);
+        }}
+        .picker-thumb {{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
         }}
         .atlas-tag {{
             display: inline-block;
@@ -819,30 +970,59 @@ def navigate_to(page: str, sample_slug: str | None = None) -> None:
     st.rerun()
 
 
-def render_top_nav(active_page: str) -> None:
+def render_sidebar_nav(active_page: str) -> None:
+    """Collapsible navigation drawer used on mobile screens."""
     logo_uri = image_to_data_uri(str(LOGO_PATH))
-    brand_col, nav_col = st.columns([0.28, 0.72], vertical_alignment="center")
-    with brand_col:
+    with st.sidebar:
         img_tag = f'<img src="{logo_uri}" alt="Logo TerraScope">' if logo_uri else ""
         st.markdown(
-            f'<div class="atlas-brand">{img_tag}'
+            f'<div class="atlas-brand" style="margin-bottom:0.85rem;">{img_tag}'
             '<div><div class="atlas-brand-title">TerraScope</div>'
             '<div class="atlas-brand-sub">Atlas Identifikasi Tanah</div></div></div>',
             unsafe_allow_html=True,
         )
-    with nav_col:
-        btn_cols = st.columns(len(NAV_ITEMS), gap="small")
-        for col, (key, label) in zip(btn_cols, NAV_ITEMS):
-            with col:
-                is_active = active_page == key
-                if st.button(
-                    label,
-                    key=f"nav_{key}",
-                    type="primary" if is_active else "secondary",
-                    use_container_width=True,
-                ):
-                    navigate_to(key)
-    st.markdown('<hr class="nav-divider">', unsafe_allow_html=True)
+        st.caption("NAVIGASI")
+        for key, label in NAV_ITEMS:
+            is_active = active_page == key
+            if st.button(
+                label,
+                key=f"sb_nav_{key}",
+                type="primary" if is_active else "secondary",
+                use_container_width=True,
+            ):
+                navigate_to(key)
+        st.divider()
+        st.caption("Model utama: MobileNetV2 (95.14% Test Accuracy)")
+        st.caption("Dataset: Soil Data V3 (8 kelas)")
+
+
+def render_top_nav(active_page: str) -> None:
+    """Polished desktop header bar (links collapse into sidebar on mobile)."""
+    logo_uri = image_to_data_uri(str(LOGO_PATH))
+    with st.container(key="atlas_topnav"):
+        brand_col, nav_col = st.columns([0.29, 0.71], vertical_alignment="center")
+        with brand_col:
+            img_tag = f'<img src="{logo_uri}" alt="Logo TerraScope">' if logo_uri else ""
+            st.markdown(
+                f'<div class="atlas-brand">{img_tag}'
+                '<div><div class="atlas-brand-title">TerraScope</div>'
+                '<div class="atlas-brand-sub">Atlas Identifikasi Tanah</div></div></div>'
+                '<p class="atlas-mobile-nav-hint">Ketuk tombol menu di kiri atas untuk membuka navigasi.</p>',
+                unsafe_allow_html=True,
+            )
+        with nav_col:
+            with st.container(key="atlas_topnav_links"):
+                btn_cols = st.columns(len(NAV_ITEMS), gap="small")
+                for col, (key, label) in zip(btn_cols, NAV_ITEMS):
+                    with col:
+                        is_active = active_page == key
+                        if st.button(
+                            label,
+                            key=f"nav_{key}",
+                            type="primary" if is_active else "secondary",
+                            use_container_width=True,
+                        ):
+                            navigate_to(key)
 
 
 def render_kpi_html(value: str, label: str, note: str, primary: bool = False) -> str:
@@ -1172,12 +1352,19 @@ def render_classification(soils: list[dict[str, Any]]) -> None:
                     scols = st.columns(4, gap="small")
                     for scol, soil in zip(scols, soils[row_start : row_start + 4]):
                         with scol:
-                            st.image(soil["image_path"], use_container_width=True)
+                            is_picked = soil["slug"] == default_slug
+                            wrap_cls = "picker-thumb-wrap is-active" if is_picked else "picker-thumb-wrap"
+                            st.markdown(
+                                f'<div class="{wrap_cls}">'
+                                f'<img class="picker-thumb" src="{soil["image_uri"]}" alt="Spesimen {_esc(soil["display_name"])}">'
+                                "</div>",
+                                unsafe_allow_html=True,
+                            )
                             short_label = soil["class_name"].replace(" soil", "")
                             if st.button(
                                 short_label,
                                 key=f"clf_pick_{soil['slug']}",
-                                type="primary" if soil["slug"] == default_slug else "secondary",
+                                type="primary" if is_picked else "secondary",
                                 use_container_width=True,
                             ):
                                 st.session_state["selected_sample_slug"] = soil["slug"]
@@ -1843,6 +2030,7 @@ def main() -> None:
     bundle = load_all_results()
     soils = get_enriched_soils()
 
+    render_sidebar_nav(active_page)
     render_top_nav(active_page)
 
     if active_page == "beranda":
