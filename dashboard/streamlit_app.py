@@ -203,50 +203,6 @@ def inject_atlas_theme() -> None:
                 min-height: 0 !important;
                 background: transparent !important;
             }}
-            .atlas-mobile-nav-hint {{
-                display: none !important;
-            }}
-        }}
-
-        /* Mobile: collapsible Botanical Field Atlas sidebar + compact top bar */
-        @media (max-width: 768px) {{
-            [data-testid="stHeader"] {{
-                background-color: {IVORY} !important;
-                border-bottom: 1px solid {BORDER} !important;
-                height: 3.35rem !important;
-                min-height: 3.35rem !important;
-                z-index: 99 !important;
-            }}
-            [data-testid="stToolbar"] {{
-                background: transparent !important;
-                padding: 0.25rem 0.65rem !important;
-            }}
-            [data-testid="collapsedControl"],
-            [data-testid="stSidebarCollapsedControl"],
-            [data-testid="stExpandSidebarButton"] {{
-                display: inline-flex !important;
-                align-items: center !important;
-                justify-content: center !important;
-                background-color: {SAND} !important;
-                color: {FOREST} !important;
-                border: 1.5px solid {BORDER_STRONG} !important;
-                border-radius: 8px !important;
-                min-width: 42px !important;
-                min-height: 42px !important;
-                box-shadow: 0 2px 8px rgba(27, 59, 43, 0.08) !important;
-            }}
-            .st-key-atlas_topnav_links {{
-                display: none !important;
-            }}
-            .atlas-mobile-nav-hint {{
-                display: block !important;
-                font-size: 0.78rem;
-                color: {INK_MUTED};
-                margin: 0.15rem 0 0 0;
-            }}
-            .block-container {{
-                padding-top: 3.85rem !important;
-            }}
         }}
 
         /* Sidebar styling (Botanical Field Atlas) */
@@ -908,9 +864,92 @@ def inject_atlas_theme() -> None:
                 grid-template-columns: 1fr;
             }}
         }}
+        @media (max-width: 768px) {{
+            /* Transparent click-through header layer holding only the sidebar toggle on the right */
+            [data-testid="stHeader"] {{
+                position: fixed !important;
+                top: 0 !important;
+                left: 0 !important;
+                right: 0 !important;
+                height: 4.25rem !important;
+                min-height: 4.25rem !important;
+                background: transparent !important;
+                border: 0 !important;
+                z-index: 1000004 !important;
+                pointer-events: none !important;
+            }}
+            [data-testid="stToolbar"] {{
+                background: transparent !important;
+                padding: 0 !important;
+                height: 4.25rem !important;
+                pointer-events: none !important;
+            }}
+            [data-testid="collapsedControl"],
+            [data-testid="stSidebarCollapsedControl"],
+            [data-testid="stExpandSidebarButton"] {{
+                pointer-events: auto !important;
+                position: fixed !important;
+                top: 0.8rem !important;
+                right: 0.9rem !important;
+                left: auto !important;
+                display: inline-flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                background-color: {SAND} !important;
+                color: {FOREST} !important;
+                border: 1.5px solid {BORDER_STRONG} !important;
+                border-radius: 8px !important;
+                min-width: 42px !important;
+                min-height: 42px !important;
+                z-index: 1000005 !important;
+                box-shadow: 0 2px 8px rgba(27, 59, 43, 0.08) !important;
+            }}
+            /* Fixed TerraScope brand header always stays on top */
+            .st-key-atlas_topnav {{
+                position: fixed !important;
+                top: 0 !important;
+                left: 0 !important;
+                right: 0 !important;
+                height: 4.25rem !important;
+                margin: 0 !important;
+                padding: 0.5rem 4.25rem 0.5rem 0.95rem !important;
+                border-radius: 0 !important;
+                border-top: 0 !important;
+                border-left: 0 !important;
+                border-right: 0 !important;
+                border-bottom: 1px solid {BORDER} !important;
+                background-color: {IVORY_ELEVATED} !important;
+                box-shadow: 0 2px 10px rgba(27, 59, 43, 0.08) !important;
+                z-index: 1000003 !important;
+                display: flex !important;
+                align-items: center !important;
+            }}
+            .st-key-atlas_topnav_links {{
+                display: none !important;
+            }}
+            /* Sidebar opens strictly BELOW the fixed TerraScope header */
+            [data-testid="stSidebar"] {{
+                top: 4.25rem !important;
+                height: calc(100vh - 4.25rem) !important;
+                height: calc(100dvh - 4.25rem) !important;
+                max-height: calc(100dvh - 4.25rem) !important;
+                z-index: 1000002 !important;
+                width: min(290px, 82vw) !important;
+                box-shadow: 4px 12px 28px rgba(27, 59, 43, 0.18) !important;
+            }}
+            [data-testid="stSidebar"] .atlas-brand {{
+                display: none !important;
+            }}
+            [data-testid="stSidebarUserContent"] {{
+                padding-top: 0.75rem !important;
+            }}
+            .block-container {{
+                padding: 5.1rem 0.95rem 2rem 0.95rem !important;
+            }}
+        }}
         @media (max-width: 680px) {{
             .block-container {{
-                padding: 0.75rem 0.85rem 2rem 0.85rem !important;
+                padding: 5.1rem 0.85rem 2rem 0.85rem !important;
             }}
             .forest-ledger,
             .workflow-row,
@@ -1006,8 +1045,7 @@ def render_top_nav(active_page: str) -> None:
             st.markdown(
                 f'<div class="atlas-brand">{img_tag}'
                 '<div><div class="atlas-brand-title">TerraScope</div>'
-                '<div class="atlas-brand-sub">Atlas Identifikasi Tanah</div></div></div>'
-                '<p class="atlas-mobile-nav-hint">Ketuk tombol menu di kiri atas untuk membuka navigasi.</p>',
+                '<div class="atlas-brand-sub">Atlas Identifikasi Tanah</div></div></div>',
                 unsafe_allow_html=True,
             )
         with nav_col:
